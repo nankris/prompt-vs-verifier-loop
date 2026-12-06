@@ -1,0 +1,26 @@
+{
+  "config": {
+    "version": 1,
+    "model": "cheap",
+    "tasks_hash": "ec055234f620d6c5d77579f15e31963d8562321b407db5160066b36453dd37a4",
+    "params": {
+      "temperature": 0,
+      "seed": 20261109,
+      "max_tokens": 500,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "arms": [
+      "plain",
+      "designed-prompt",
+      "self-critique",
+      "partial-verifier",
+      "full-verifier"
+    ]
+  },
+  "complete": true,
+  "smoke": true,
+  "expected_rows": 10,
+  "started_at": "2026-11-09T22:16:31.194303+00:00"
+}

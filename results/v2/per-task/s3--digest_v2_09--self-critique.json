@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_09",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Rivers Update Today\",\n  \"bullets\": [\n    \"Rapids gauged at 12 stations\",\n    \"Eddy cleared fallen debris\",\n    \"Ford published flood bulletins\",\n    \"Bank planted willow cuttings\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rapids": true,
+    "required:Eddy": true,
+    "required:Ford": true,
+    "required:Bank": true,
+    "required:12": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Rapids": true,
+    "position:2:Eddy": true,
+    "position:3:Ford": true,
+    "position:4:Bank": true
+  },
+  "total_prompt_tokens": 574,
+  "total_completion_tokens": 62,
+  "seconds": 8.773298757998418,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Rivers Update Today\",\n  \"bullets\": [\n    \"Rapids gauged at 12 stations\",\n    \"Eddy cleared fallen debris\",\n    \"Ford published flood bulletins\",\n    \"Bank planted willow cuttings\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Rivers Update Today\",\n  \"bullets\": [\n    \"Rapids gauged at 12 stations\",\n    \"Eddy cleared fallen debris\",\n    \"Ford published flood bulletins\",\n    \"Bank planted willow cuttings\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Rivers Update Today\",\n  \"bullets\": [\n    \"Rapids gauged at 12 stations\",\n    \"Eddy cleared fallen debris\",\n    \"Ford published flood bulletins\",\n    \"Bank planted willow cuttings\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rapids": true,
+          "required:Eddy": true,
+          "required:Ford": true,
+          "required:Bank": true,
+          "required:12": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Rapids": true,
+          "position:2:Eddy": true,
+          "position:3:Ford": true,
+          "position:4:Bank": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 238,
+      "completion_tokens": 60,
+      "seconds": 8.038329671999236,
+      "cache_hit": false,
+      "cache_key": "ed16b2153e15c7847baddc060824402a5112a01f5c67a74dea0bdf1e61844000",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Rivers Update Today\",\n  \"bullets\": [\n    \"Rapids gauged at 12 stations\",\n    \"Eddy cleared fallen debris\",\n    \"Ford published flood bulletins\",\n    \"Bank planted willow cuttings\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rapids": true,
+          "required:Eddy": true,
+          "required:Ford": true,
+          "required:Bank": true,
+          "required:12": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Rapids": true,
+          "position:2:Eddy": true,
+          "position:3:Ford": true,
+          "position:4:Bank": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 336,
+      "completion_tokens": 2,
+      "seconds": 0.7349690859991824,
+      "cache_hit": false,
+      "cache_key": "dd886bc159e0b805d98170c5c764eacf261a506809ef813b14831e80de78de7f",
+      "finish_reason": "stop"
+    }
+  ]
+}

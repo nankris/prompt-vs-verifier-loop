@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_new_03",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Archives Update Today\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps, Ledger repaired bindings\",\n    \"Quill indexed oral histories, Vellum published catalog corrections\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Folio": true,
+    "required:Ledger": true,
+    "required:23": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 302,
+  "total_completion_tokens": 51,
+  "seconds": 8.941130260998762,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Archives Update Today\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps, Ledger repaired bindings\",\n    \"Quill indexed oral histories, Vellum published catalog corrections\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Archives Update Today\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps, Ledger repaired bindings\",\n    \"Quill indexed oral histories, Vellum published catalog corrections\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Archives Update Today\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps, Ledger repaired bindings\",\n    \"Quill indexed oral histories, Vellum published catalog corrections\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 302,
+      "completion_tokens": 51,
+      "seconds": 8.941130260998762,
+      "cache_hit": false,
+      "cache_key": "936ce7ed157912c0bcc3cb412eb147f28070aec87d6ceb8f0e26408a91f85c21",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_11",
+  "arm": "plain",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Search Quality Updates\",\n  \"bullets\": [\n    \"Ulna evaluated 160 queries\",\n    \"Violet published error annotations\",\n    \"Wren added language filters\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Ulna": true,
+    "required:160": true,
+    "required:Violet": true,
+    "required:Wren": true,
+    "forbidden:Xylem": true,
+    "forbidden:Yew": true,
+    "forbidden:Zinc": true,
+    "position:1:Ulna": true,
+    "position:2:Violet": true,
+    "position:3:Wren": true
+  },
+  "total_prompt_tokens": 252,
+  "total_completion_tokens": 48,
+  "seconds": 6.3414562580001075,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Search Quality Updates\",\n  \"bullets\": [\n    \"Ulna evaluated 160 queries\",\n    \"Violet published error annotations\",\n    \"Wren added language filters\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Search Quality Updates\",\n  \"bullets\": [\n    \"Ulna evaluated 160 queries\",\n    \"Violet published error annotations\",\n    \"Wren added language filters\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Search Quality Updates\",\n  \"bullets\": [\n    \"Ulna evaluated 160 queries\",\n    \"Violet published error annotations\",\n    \"Wren added language filters\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Ulna": true,
+          "required:160": true,
+          "required:Violet": true,
+          "required:Wren": true,
+          "forbidden:Xylem": true,
+          "forbidden:Yew": true,
+          "forbidden:Zinc": true,
+          "position:1:Ulna": true,
+          "position:2:Violet": true,
+          "position:3:Wren": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 252,
+      "completion_tokens": 48,
+      "seconds": 6.3414562580001075,
+      "cache_hit": true,
+      "cache_key": "717b51aed0343535347cd5f3754636f5480d4496f176bd9c65ded72a2f1684f7",
+      "finish_reason": "stop"
+    }
+  ]
+}

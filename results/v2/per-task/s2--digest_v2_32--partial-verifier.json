@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_32",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Roast": true,
+    "required:Crema": true,
+    "required:Barista": true,
+    "required:18": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Roast": true,
+    "position:2:Crema": true,
+    "position:3:Barista": true
+  },
+  "total_prompt_tokens": 229,
+  "total_completion_tokens": 49,
+  "seconds": 5.500790912999946,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Roast": true,
+          "required:Crema": true,
+          "required:Barista": true,
+          "required:18": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Roast": true,
+          "position:2:Crema": true,
+          "position:3:Barista": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 229,
+      "completion_tokens": 49,
+      "seconds": 5.500790912999946,
+      "cache_hit": false,
+      "cache_key": "eae3c4e8788bbec809906e33bdd86e5d9866d766180172d2e7224a8f4ebd4d03",
+      "finish_reason": "stop"
+    }
+  ]
+}

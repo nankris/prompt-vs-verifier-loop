@@ -1,0 +1,102 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_31",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Zamboni": true,
+    "required:Skate": true,
+    "required:22": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 469,
+  "total_completion_tokens": 47,
+  "seconds": 11.41095095700075,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Zamboni": true,
+          "required:Skate": true,
+          "required:22": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 193,
+      "completion_tokens": 45,
+      "seconds": 10.392884962000608,
+      "cache_hit": true,
+      "cache_key": "2a6140934033a7926dbdea2315b281e1b790bfe2f446f2113ee969c38c7e6f21",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Zamboni": true,
+          "required:Skate": true,
+          "required:22": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 276,
+      "completion_tokens": 2,
+      "seconds": 1.0180659950001427,
+      "cache_hit": false,
+      "cache_key": "9394b34b6de97498bb3510808ce82974a3db78adb9a6d3e2491866ebcdaf6692",
+      "finish_reason": "stop"
+    }
+  ]
+}

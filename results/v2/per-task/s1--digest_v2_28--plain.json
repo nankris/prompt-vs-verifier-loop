@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_28",
+  "arm": "plain",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Shaft Survey Completes 11 Sections\",\n  \"bullets\": [\n    \"Shaft surveyed 11 tunnel sections for stability\",\n    \"Ore assayed samples to confirm mineral content\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Shaft": true,
+    "required:Ore": true,
+    "required:11": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 185,
+  "total_completion_tokens": 51,
+  "seconds": 8.512185319999844,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Shaft Survey Completes 11 Sections\",\n  \"bullets\": [\n    \"Shaft surveyed 11 tunnel sections for stability\",\n    \"Ore assayed samples to confirm mineral content\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Shaft Survey Completes 11 Sections\",\n  \"bullets\": [\n    \"Shaft surveyed 11 tunnel sections for stability\",\n    \"Ore assayed samples to confirm mineral content\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Shaft Survey Completes 11 Sections\",\n  \"bullets\": [\n    \"Shaft surveyed 11 tunnel sections for stability\",\n    \"Ore assayed samples to confirm mineral content\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Shaft": true,
+          "required:Ore": true,
+          "required:11": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 185,
+      "completion_tokens": 51,
+      "seconds": 8.512185319999844,
+      "cache_hit": false,
+      "cache_key": "35be3fd3bbdd8f883802ed2e693563b576ffdd72b1344036dcadac3ff087d89a",
+      "finish_reason": "stop"
+    }
+  ]
+}

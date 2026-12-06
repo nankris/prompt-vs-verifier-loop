@@ -1,0 +1,6 @@
+__pycache__/
+.mplconfig/
+results/cache*.jsonl
+results/*/cache*.jsonl
+*.gguf
+.venv/

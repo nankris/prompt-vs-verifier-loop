@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_30",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rudder": true,
+    "required:Aileron": true,
+    "required:Flap": true,
+    "required:Throttle": true,
+    "required:6": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Rudder": true,
+    "position:2:Aileron": true,
+    "position:3:Flap": true,
+    "position:4:Throttle": true
+  },
+  "total_prompt_tokens": 582,
+  "total_completion_tokens": 60,
+  "seconds": 11.962540265998541,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rudder": true,
+          "required:Aileron": true,
+          "required:Flap": true,
+          "required:Throttle": true,
+          "required:6": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Rudder": true,
+          "position:2:Aileron": true,
+          "position:3:Flap": true,
+          "position:4:Throttle": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 243,
+      "completion_tokens": 58,
+      "seconds": 10.77764014999957,
+      "cache_hit": true,
+      "cache_key": "6a140aef2ef5d819422722a92e97f32fc5daaee0714a293c8edddf058287d8df",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rudder": true,
+          "required:Aileron": true,
+          "required:Flap": true,
+          "required:Throttle": true,
+          "required:6": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Rudder": true,
+          "position:2:Aileron": true,
+          "position:3:Flap": true,
+          "position:4:Throttle": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 339,
+      "completion_tokens": 2,
+      "seconds": 1.1849001159989712,
+      "cache_hit": false,
+      "cache_key": "5e7597008faa0b6c5ac75551003dc95856f1a0d26b47d5f44d7ca0af9730b728",
+      "finish_reason": "stop"
+    }
+  ]
+}

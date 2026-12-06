@@ -1,0 +1,11 @@
+model,task,arm,attempts,full_pass,visible_pass,content_pass,score,total_prompt_tokens,total_completion_tokens,seconds
+cheap,digest_01,plain,1,False,False,False,0.75,227,62,3.9588666970012127
+cheap,digest_01,designed-prompt,1,False,False,True,0.9166666666666666,356,70,3.494266219997371
+cheap,digest_01,self-critique,2,False,False,False,0.75,554,64,4.504140213000937
+cheap,digest_01,partial-verifier,3,False,False,False,0.08333333333333333,1065,193,10.938582937997126
+cheap,digest_01,full-verifier,3,False,False,False,0.08333333333333333,1221,193,11.086281836003764
+cheap,digest_new_01,plain,1,True,True,True,1.0,189,40,1.9018005219986662
+cheap,digest_new_01,designed-prompt,1,True,True,True,1.0,303,40,1.883323232003022
+cheap,digest_new_01,self-critique,2,True,True,True,1.0,456,42,2.2827590919987415
+cheap,digest_new_01,partial-verifier,1,True,True,True,1.0,189,40,1.9018005219986662
+cheap,digest_new_01,full-verifier,1,True,True,True,1.0,189,40,1.9018005219986662

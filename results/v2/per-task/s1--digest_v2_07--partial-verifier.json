@@ -1,0 +1,106 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_07",
+  "arm": "partial-verifier",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Magma, Caldera, 6 Monitors Update\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety.\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Magma": true,
+    "required:Caldera": true,
+    "required:6": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 466,
+  "total_completion_tokens": 105,
+  "seconds": 13.812968841000838,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Volcano Updates: Magma, Caldera, 6 Monitors\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety.\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Volcano Updates: Magma, Caldera, 6 Monitors\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety.\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Volcano Updates: Magma, Caldera, 6 Monitors\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety.\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Magma": true,
+          "required:Caldera": true,
+          "required:6": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 187,
+      "completion_tokens": 54,
+      "seconds": 6.632456156999979,
+      "cache_hit": false,
+      "cache_key": "8a9b421e5543d8d16e43cb2d7f046a1c8f41ae746864a340f111607c02384250",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Magma, Caldera, 6 Monitors Update\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety.\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Magma, Caldera, 6 Monitors Update\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety.\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Magma, Caldera, 6 Monitors Update\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety.\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Magma": true,
+          "required:Caldera": true,
+          "required:6": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 279,
+      "completion_tokens": 51,
+      "seconds": 7.18051268400086,
+      "cache_hit": false,
+      "cache_key": "72cc7c6670965729de6907dccd2996419ecefc1684f2b5fcaebde3e3b5932834",
+      "finish_reason": "stop"
+    }
+  ]
+}

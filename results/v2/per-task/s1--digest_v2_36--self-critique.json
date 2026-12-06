@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_36",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Scent Developments Update\",\n  \"bullets\": [\n    \"Musk blended 30 scent trials\",\n    \"Amber filtered oil batches\",\n    \"Citrus labeled sample vials\",\n    \"Vetiver published allergy notes\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9444444444444444,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Musk": true,
+    "required:Amber": true,
+    "required:Citrus": true,
+    "required:Vetiver": true,
+    "required:30": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Musk": true,
+    "position:2:Amber": true,
+    "position:3:Citrus": true,
+    "position:4:Vetiver": true
+  },
+  "total_prompt_tokens": 577,
+  "total_completion_tokens": 61,
+  "seconds": 8.50479453999651,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Scent Developments Update\",\n  \"bullets\": [\n    \"Musk blended 30 scent trials\",\n    \"Amber filtered oil batches\",\n    \"Citrus labeled sample vials\",\n    \"Vetiver published allergy notes\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Scent Developments Update\",\n  \"bullets\": [\n    \"Musk blended 30 scent trials\",\n    \"Amber filtered oil batches\",\n    \"Citrus labeled sample vials\",\n    \"Vetiver published allergy notes\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Scent Developments Update\",\n  \"bullets\": [\n    \"Musk blended 30 scent trials\",\n    \"Amber filtered oil batches\",\n    \"Citrus labeled sample vials\",\n    \"Vetiver published allergy notes\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9444444444444444,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Musk": true,
+          "required:Amber": true,
+          "required:Citrus": true,
+          "required:Vetiver": true,
+          "required:30": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Musk": true,
+          "position:2:Amber": true,
+          "position:3:Citrus": true,
+          "position:4:Vetiver": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 240,
+      "completion_tokens": 59,
+      "seconds": 7.714075593998132,
+      "cache_hit": false,
+      "cache_key": "2f03b75ae6b6ac41832d8ec26ca72f8fbd520ad4bdecfec210c136d2a274990e",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Scent Developments Update\",\n  \"bullets\": [\n    \"Musk blended 30 scent trials\",\n    \"Amber filtered oil batches\",\n    \"Citrus labeled sample vials\",\n    \"Vetiver published allergy notes\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9444444444444444,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Musk": true,
+          "required:Amber": true,
+          "required:Citrus": true,
+          "required:Vetiver": true,
+          "required:30": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Musk": true,
+          "position:2:Amber": true,
+          "position:3:Citrus": true,
+          "position:4:Vetiver": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 337,
+      "completion_tokens": 2,
+      "seconds": 0.7907189459983783,
+      "cache_hit": false,
+      "cache_key": "c9688b346777669fc7649819d4fb6023647a363290e6f256dfd55121e5a61717",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_07",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Atlas": true,
+    "required:9": true,
+    "required:Beacon": true,
+    "required:Cedar": true,
+    "forbidden:Delta": true,
+    "forbidden:30": true,
+    "forbidden:Elm": true,
+    "position:1:Atlas": true,
+    "position:2:Beacon": true,
+    "position:3:Cedar": true
+  },
+  "total_prompt_tokens": 575,
+  "total_completion_tokens": 55,
+  "seconds": 9.465957736996643,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Atlas": true,
+          "required:9": true,
+          "required:Beacon": true,
+          "required:Cedar": true,
+          "forbidden:Delta": true,
+          "forbidden:30": true,
+          "forbidden:Elm": true,
+          "position:1:Atlas": true,
+          "position:2:Beacon": true,
+          "position:3:Cedar": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 242,
+      "completion_tokens": 53,
+      "seconds": 8.680450535997807,
+      "cache_hit": false,
+      "cache_key": "56e2d64f9a2d53cab386c8fd7a416e2bb6d5038314252333a2e6f2d3d0d5a3bb",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Atlas": true,
+          "required:9": true,
+          "required:Beacon": true,
+          "required:Cedar": true,
+          "forbidden:Delta": true,
+          "forbidden:30": true,
+          "forbidden:Elm": true,
+          "position:1:Atlas": true,
+          "position:2:Beacon": true,
+          "position:3:Cedar": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 333,
+      "completion_tokens": 2,
+      "seconds": 0.7855072009988362,
+      "cache_hit": false,
+      "cache_key": "35e9e7f1977eff0e11ae32a50d3ae4b6f723a25e935b3f01815e3a7860868f79",
+      "finish_reason": "stop"
+    }
+  ]
+}

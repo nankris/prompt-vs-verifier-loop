@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_16",
+  "arm": "plain",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Wildlife Update: Birds, Marten, and Voles\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in flight\",\n    \"Marten cleared nesting boxes; vole burrows counted\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Falcon": true,
+    "required:Marten": true,
+    "required:33": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 191,
+  "total_completion_tokens": 57,
+  "seconds": 7.954342187000293,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Wildlife Update: Birds, Marten, and Voles\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in flight\",\n    \"Marten cleared nesting boxes; vole burrows counted\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Wildlife Update: Birds, Marten, and Voles\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in flight\",\n    \"Marten cleared nesting boxes; vole burrows counted\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Wildlife Update: Birds, Marten, and Voles\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in flight\",\n    \"Marten cleared nesting boxes; vole burrows counted\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Falcon": true,
+          "required:Marten": true,
+          "required:33": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": false,
+        "violations": []
+      },
+      "prompt_tokens": 191,
+      "completion_tokens": 57,
+      "seconds": 7.954342187000293,
+      "cache_hit": false,
+      "cache_key": "1cd811c14f6462de8e54b43f1b17ea8bd65ff88210a9145dd7eb564d764dd647",
+      "finish_reason": "stop"
+    }
+  ]
+}

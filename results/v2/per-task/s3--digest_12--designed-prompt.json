@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_12",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Climate compute updates\",\n  \"bullets\": [\n    \"Aurora reduced cooling water use by 16 percent\",\n    \"Bramble measured hourly power demand\",\n    \"Cirrus shared a workload scheduler\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Aurora": true,
+    "required:16": true,
+    "required:Bramble": true,
+    "required:Cirrus": true,
+    "forbidden:Estuary": true,
+    "forbidden:Drift": true,
+    "position:1:Aurora": true,
+    "position:2:Bramble": true,
+    "position:3:Cirrus": true
+  },
+  "total_prompt_tokens": 402,
+  "total_completion_tokens": 55,
+  "seconds": 8.927833957000985,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Climate compute updates\",\n  \"bullets\": [\n    \"Aurora reduced cooling water use by 16 percent\",\n    \"Bramble measured hourly power demand\",\n    \"Cirrus shared a workload scheduler\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Climate compute updates\",\n  \"bullets\": [\n    \"Aurora reduced cooling water use by 16 percent\",\n    \"Bramble measured hourly power demand\",\n    \"Cirrus shared a workload scheduler\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Climate compute updates\",\n  \"bullets\": [\n    \"Aurora reduced cooling water use by 16 percent\",\n    \"Bramble measured hourly power demand\",\n    \"Cirrus shared a workload scheduler\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Aurora": true,
+          "required:16": true,
+          "required:Bramble": true,
+          "required:Cirrus": true,
+          "forbidden:Estuary": true,
+          "forbidden:Drift": true,
+          "position:1:Aurora": true,
+          "position:2:Bramble": true,
+          "position:3:Cirrus": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 402,
+      "completion_tokens": 55,
+      "seconds": 8.927833957000985,
+      "cache_hit": false,
+      "cache_key": "4154aac2565a51777f3a8a20bb17f5131ce717ecd0a4578bb8370c8a526ca010",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,941 @@
+[
+  {
+    "model": "cheap",
+    "task": "digest_01",
+    "arm": "plain",
+    "attempts": 1,
+    "final_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+    "full_pass": false,
+    "visible_pass": false,
+    "content_pass": false,
+    "score": 0.75,
+    "checks": {
+      "valid_json": true,
+      "exact_keys": true,
+      "title_string": true,
+      "title_length": false,
+      "bullet_strings": true,
+      "bullet_count": true,
+      "word_limit": true,
+      "required:Aster": false,
+      "required:12": false,
+      "required:Birch": true,
+      "required:3": true,
+      "forbidden:Dune": true
+    },
+    "total_prompt_tokens": 227,
+    "total_completion_tokens": 62,
+    "seconds": 3.9588666970012127,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.75,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": false,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": true,
+            "required:3": true,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "none",
+          "pass": false,
+          "violations": []
+        },
+        "prompt_tokens": 227,
+        "completion_tokens": 62,
+        "seconds": 3.9588666970012127,
+        "cache_hit": false,
+        "cache_key": "ba77b9b7f4916e6925e7818785216cbff0b65cdf4a6ee8a7a03d31ca90656c69",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_01",
+    "arm": "designed-prompt",
+    "attempts": 1,
+    "final_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages. Birch opened 3 regional data centers for researchers.\",\n  \"bullets\": [\n    \"Aster released a tiny language model with 12 supported languages.\",\n    \"Birch opened 3 regional data centers for researchers.\"\n  ]\n}",
+    "full_pass": false,
+    "visible_pass": false,
+    "content_pass": true,
+    "score": 0.9166666666666666,
+    "checks": {
+      "valid_json": true,
+      "exact_keys": true,
+      "title_string": true,
+      "title_length": false,
+      "bullet_strings": true,
+      "bullet_count": true,
+      "word_limit": true,
+      "required:Aster": true,
+      "required:12": true,
+      "required:Birch": true,
+      "required:3": true,
+      "forbidden:Dune": true
+    },
+    "total_prompt_tokens": 356,
+    "total_completion_tokens": 70,
+    "seconds": 3.494266219997371,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages. Birch opened 3 regional data centers for researchers.\",\n  \"bullets\": [\n    \"Aster released a tiny language model with 12 supported languages.\",\n    \"Birch opened 3 regional data centers for researchers.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages. Birch opened 3 regional data centers for researchers.\",\n  \"bullets\": [\n    \"Aster released a tiny language model with 12 supported languages.\",\n    \"Birch opened 3 regional data centers for researchers.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages. Birch opened 3 regional data centers for researchers.\",\n  \"bullets\": [\n    \"Aster released a tiny language model with 12 supported languages.\",\n    \"Birch opened 3 regional data centers for researchers.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": true,
+          "score": 0.9166666666666666,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": false,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Aster": true,
+            "required:12": true,
+            "required:Birch": true,
+            "required:3": true,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "none",
+          "pass": false,
+          "violations": []
+        },
+        "prompt_tokens": 356,
+        "completion_tokens": 70,
+        "seconds": 3.494266219997371,
+        "cache_hit": false,
+        "cache_key": "eb2b64b05193c5460c4252d8317a84d3ebf1d9badb34e070b5927750e2c31f81",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_01",
+    "arm": "self-critique",
+    "attempts": 2,
+    "final_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+    "full_pass": false,
+    "visible_pass": false,
+    "content_pass": false,
+    "score": 0.75,
+    "checks": {
+      "valid_json": true,
+      "exact_keys": true,
+      "title_string": true,
+      "title_length": false,
+      "bullet_strings": true,
+      "bullet_count": true,
+      "word_limit": true,
+      "required:Aster": false,
+      "required:12": false,
+      "required:Birch": true,
+      "required:3": true,
+      "forbidden:Dune": true
+    },
+    "total_prompt_tokens": 554,
+    "total_completion_tokens": 64,
+    "seconds": 4.504140213000937,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.75,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": false,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": true,
+            "required:3": true,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "self",
+          "ok": false
+        },
+        "prompt_tokens": 227,
+        "completion_tokens": 62,
+        "seconds": 3.9588666970012127,
+        "cache_hit": true,
+        "cache_key": "ba77b9b7f4916e6925e7818785216cbff0b65cdf4a6ee8a7a03d31ca90656c69",
+        "finish_reason": "stop"
+      },
+      {
+        "attempt": 2,
+        "output": "OK",
+        "raw_output": "OK",
+        "effective_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "accepted_ok": true,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.75,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": false,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": true,
+            "required:3": true,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "self",
+          "ok": true
+        },
+        "prompt_tokens": 327,
+        "completion_tokens": 2,
+        "seconds": 0.5452735159997246,
+        "cache_hit": false,
+        "cache_key": "fa876d89c81cc6fb82611368f603ddbd75627aaf4aeedd50530a0cf782c4590b",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_01",
+    "arm": "partial-verifier",
+    "attempts": 3,
+    "final_answer": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+    "full_pass": false,
+    "visible_pass": false,
+    "content_pass": false,
+    "score": 0.08333333333333333,
+    "checks": {
+      "valid_json": false,
+      "exact_keys": false,
+      "title_string": false,
+      "title_length": false,
+      "bullet_strings": false,
+      "bullet_count": false,
+      "word_limit": false,
+      "required:Aster": false,
+      "required:12": false,
+      "required:Birch": false,
+      "required:3": false,
+      "forbidden:Dune": true
+    },
+    "total_prompt_tokens": 1065,
+    "total_completion_tokens": 193,
+    "seconds": 10.938582937997126,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.75,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": false,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": true,
+            "required:3": true,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "visible",
+          "pass": false,
+          "violations": [
+            "title_length: title must have at most 40 characters."
+          ]
+        },
+        "prompt_tokens": 227,
+        "completion_tokens": 62,
+        "seconds": 3.9588666970012127,
+        "cache_hit": true,
+        "cache_key": "ba77b9b7f4916e6925e7818785216cbff0b65cdf4a6ee8a7a03d31ca90656c69",
+        "finish_reason": "stop"
+      },
+      {
+        "attempt": 2,
+        "output": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}\n```",
+        "raw_output": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}\n```",
+        "effective_answer": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}\n```",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.08333333333333333,
+          "checks": {
+            "valid_json": false,
+            "exact_keys": false,
+            "title_string": false,
+            "title_length": false,
+            "bullet_strings": false,
+            "bullet_count": false,
+            "word_limit": false,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": false,
+            "required:3": false,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "visible",
+          "pass": false,
+          "violations": [
+            "valid_json: Output must be one strict JSON object, with no duplicate keys or commentary.",
+            "exact_keys: Use exactly the keys title and bullets.",
+            "title_string: title must be a nonempty string.",
+            "title_length: title must have at most 40 characters.",
+            "bullet_strings: bullets must be a nonempty array of nonempty strings.",
+            "bullet_count: Use exactly 2 bullets.",
+            "word_limit: Each bullet must have at most 12 whitespace-separated words."
+          ]
+        },
+        "prompt_tokens": 327,
+        "completion_tokens": 66,
+        "seconds": 3.016823432997626,
+        "cache_hit": false,
+        "cache_key": "04bf47710de6c5e468838ddc806e3dac41d42181abf68b02844a0f2657f4d816",
+        "finish_reason": "stop"
+      },
+      {
+        "attempt": 3,
+        "output": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "raw_output": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "effective_answer": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.08333333333333333,
+          "checks": {
+            "valid_json": false,
+            "exact_keys": false,
+            "title_string": false,
+            "title_length": false,
+            "bullet_strings": false,
+            "bullet_count": false,
+            "word_limit": false,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": false,
+            "required:3": false,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "visible",
+          "pass": false,
+          "violations": [
+            "valid_json: Output must be one strict JSON object, with no duplicate keys or commentary.",
+            "exact_keys: Use exactly the keys title and bullets.",
+            "title_string: title must be a nonempty string.",
+            "title_length: title must have at most 40 characters.",
+            "bullet_strings: bullets must be a nonempty array of nonempty strings.",
+            "bullet_count: Use exactly 2 bullets.",
+            "word_limit: Each bullet must have at most 12 whitespace-separated words."
+          ]
+        },
+        "prompt_tokens": 511,
+        "completion_tokens": 65,
+        "seconds": 3.962892807998287,
+        "cache_hit": false,
+        "cache_key": "347e257dc72936c1f75bf4f2080157ed5de57275d72e2e3e8c3b2c9507573d57",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_01",
+    "arm": "full-verifier",
+    "attempts": 3,
+    "final_answer": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+    "full_pass": false,
+    "visible_pass": false,
+    "content_pass": false,
+    "score": 0.08333333333333333,
+    "checks": {
+      "valid_json": false,
+      "exact_keys": false,
+      "title_string": false,
+      "title_length": false,
+      "bullet_strings": false,
+      "bullet_count": false,
+      "word_limit": false,
+      "required:Aster": false,
+      "required:12": false,
+      "required:Birch": false,
+      "required:3": false,
+      "forbidden:Dune": true
+    },
+    "total_prompt_tokens": 1221,
+    "total_completion_tokens": 193,
+    "seconds": 11.086281836003764,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.75,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": false,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": true,
+            "required:3": true,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "full",
+          "pass": false,
+          "violations": [
+            "title_length: title must have at most 40 characters.",
+            "required:Aster: Bullets must contain whole term 'Aster' (case-insensitive).",
+            "required:12: Bullets must contain whole term '12' (case-insensitive)."
+          ]
+        },
+        "prompt_tokens": 227,
+        "completion_tokens": 62,
+        "seconds": 3.9588666970012127,
+        "cache_hit": true,
+        "cache_key": "ba77b9b7f4916e6925e7818785216cbff0b65cdf4a6ee8a7a03d31ca90656c69",
+        "finish_reason": "stop"
+      },
+      {
+        "attempt": 2,
+        "output": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}\n```",
+        "raw_output": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}\n```",
+        "effective_answer": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}\n```",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.08333333333333333,
+          "checks": {
+            "valid_json": false,
+            "exact_keys": false,
+            "title_string": false,
+            "title_length": false,
+            "bullet_strings": false,
+            "bullet_count": false,
+            "word_limit": false,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": false,
+            "required:3": false,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "full",
+          "pass": false,
+          "violations": [
+            "valid_json: Output must be one strict JSON object, with no duplicate keys or commentary.",
+            "exact_keys: Use exactly the keys title and bullets.",
+            "title_string: title must be a nonempty string.",
+            "title_length: title must have at most 40 characters.",
+            "bullet_strings: bullets must be a nonempty array of nonempty strings.",
+            "bullet_count: Use exactly 2 bullets.",
+            "word_limit: Each bullet must have at most 12 whitespace-separated words.",
+            "required:Aster: Bullets must contain whole term 'Aster' (case-insensitive).",
+            "required:12: Bullets must contain whole term '12' (case-insensitive).",
+            "required:Birch: Bullets must contain whole term 'Birch' (case-insensitive).",
+            "required:3: Bullets must contain whole term '3' (case-insensitive)."
+          ]
+        },
+        "prompt_tokens": 366,
+        "completion_tokens": 66,
+        "seconds": 3.032057402000646,
+        "cache_hit": false,
+        "cache_key": "f83b1f1cd53c587ebe44663f79e17720ee8ef52497e7a85117643120bcfca93a",
+        "finish_reason": "stop"
+      },
+      {
+        "attempt": 3,
+        "output": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "raw_output": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "effective_answer": "```json\n{\n  \"title\": \"Aster released a tiny language model with 12 supported languages.\",\n  \"bullets\": [\n    \"Birch opened 3 regional data centers for researchers.\",\n    \"Cobalt cut inference latency by 18 percent in its internal benchmark.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": false,
+          "visible_pass": false,
+          "content_pass": false,
+          "score": 0.08333333333333333,
+          "checks": {
+            "valid_json": false,
+            "exact_keys": false,
+            "title_string": false,
+            "title_length": false,
+            "bullet_strings": false,
+            "bullet_count": false,
+            "word_limit": false,
+            "required:Aster": false,
+            "required:12": false,
+            "required:Birch": false,
+            "required:3": false,
+            "forbidden:Dune": true
+          }
+        },
+        "checker": {
+          "kind": "full",
+          "pass": false,
+          "violations": [
+            "valid_json: Output must be one strict JSON object, with no duplicate keys or commentary.",
+            "exact_keys: Use exactly the keys title and bullets.",
+            "title_string: title must be a nonempty string.",
+            "title_length: title must have at most 40 characters.",
+            "bullet_strings: bullets must be a nonempty array of nonempty strings.",
+            "bullet_count: Use exactly 2 bullets.",
+            "word_limit: Each bullet must have at most 12 whitespace-separated words.",
+            "required:Aster: Bullets must contain whole term 'Aster' (case-insensitive).",
+            "required:12: Bullets must contain whole term '12' (case-insensitive).",
+            "required:Birch: Bullets must contain whole term 'Birch' (case-insensitive).",
+            "required:3: Bullets must contain whole term '3' (case-insensitive)."
+          ]
+        },
+        "prompt_tokens": 628,
+        "completion_tokens": 65,
+        "seconds": 4.095357737001905,
+        "cache_hit": false,
+        "cache_key": "393fa1bf303283eb8b1035b35106f7563eaa81dccc3f4771e46733abab43140d",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_new_01",
+    "arm": "plain",
+    "attempts": 1,
+    "final_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+    "full_pass": true,
+    "visible_pass": true,
+    "content_pass": true,
+    "score": 1.0,
+    "checks": {
+      "valid_json": true,
+      "exact_keys": true,
+      "title_string": true,
+      "title_length": true,
+      "bullet_strings": true,
+      "bullet_count": true,
+      "word_limit": true,
+      "required:Marsh": true,
+      "required:Reed": true,
+      "required:14": true,
+      "forbidden:Glitter": true
+    },
+    "total_prompt_tokens": 189,
+    "total_completion_tokens": 40,
+    "seconds": 1.9018005219986662,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": true,
+          "visible_pass": true,
+          "content_pass": true,
+          "score": 1.0,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": true,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Marsh": true,
+            "required:Reed": true,
+            "required:14": true,
+            "forbidden:Glitter": true
+          }
+        },
+        "checker": {
+          "kind": "none",
+          "pass": true,
+          "violations": []
+        },
+        "prompt_tokens": 189,
+        "completion_tokens": 40,
+        "seconds": 1.9018005219986662,
+        "cache_hit": false,
+        "cache_key": "066ec707fd3b2b878010d892dda0eddd25b1d8ee79cc528f129b09fa08b93778",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_new_01",
+    "arm": "designed-prompt",
+    "attempts": 1,
+    "final_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+    "full_pass": true,
+    "visible_pass": true,
+    "content_pass": true,
+    "score": 1.0,
+    "checks": {
+      "valid_json": true,
+      "exact_keys": true,
+      "title_string": true,
+      "title_length": true,
+      "bullet_strings": true,
+      "bullet_count": true,
+      "word_limit": true,
+      "required:Marsh": true,
+      "required:Reed": true,
+      "required:14": true,
+      "forbidden:Glitter": true
+    },
+    "total_prompt_tokens": 303,
+    "total_completion_tokens": 40,
+    "seconds": 1.883323232003022,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": true,
+          "visible_pass": true,
+          "content_pass": true,
+          "score": 1.0,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": true,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Marsh": true,
+            "required:Reed": true,
+            "required:14": true,
+            "forbidden:Glitter": true
+          }
+        },
+        "checker": {
+          "kind": "none",
+          "pass": true,
+          "violations": []
+        },
+        "prompt_tokens": 303,
+        "completion_tokens": 40,
+        "seconds": 1.883323232003022,
+        "cache_hit": false,
+        "cache_key": "0254647fcd709d66bef60d344f7ef8f1da54efe04cee6d7f0cba0eecf33ea710",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_new_01",
+    "arm": "self-critique",
+    "attempts": 2,
+    "final_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+    "full_pass": true,
+    "visible_pass": true,
+    "content_pass": true,
+    "score": 1.0,
+    "checks": {
+      "valid_json": true,
+      "exact_keys": true,
+      "title_string": true,
+      "title_length": true,
+      "bullet_strings": true,
+      "bullet_count": true,
+      "word_limit": true,
+      "required:Marsh": true,
+      "required:Reed": true,
+      "required:14": true,
+      "forbidden:Glitter": true
+    },
+    "total_prompt_tokens": 456,
+    "total_completion_tokens": 42,
+    "seconds": 2.2827590919987415,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": true,
+          "visible_pass": true,
+          "content_pass": true,
+          "score": 1.0,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": true,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Marsh": true,
+            "required:Reed": true,
+            "required:14": true,
+            "forbidden:Glitter": true
+          }
+        },
+        "checker": {
+          "kind": "self",
+          "ok": false
+        },
+        "prompt_tokens": 189,
+        "completion_tokens": 40,
+        "seconds": 1.9018005219986662,
+        "cache_hit": true,
+        "cache_key": "066ec707fd3b2b878010d892dda0eddd25b1d8ee79cc528f129b09fa08b93778",
+        "finish_reason": "stop"
+      },
+      {
+        "attempt": 2,
+        "output": "OK",
+        "raw_output": "OK",
+        "effective_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "accepted_ok": true,
+        "grade": {
+          "full_pass": true,
+          "visible_pass": true,
+          "content_pass": true,
+          "score": 1.0,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": true,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Marsh": true,
+            "required:Reed": true,
+            "required:14": true,
+            "forbidden:Glitter": true
+          }
+        },
+        "checker": {
+          "kind": "self",
+          "ok": true
+        },
+        "prompt_tokens": 267,
+        "completion_tokens": 2,
+        "seconds": 0.38095857000007527,
+        "cache_hit": false,
+        "cache_key": "004afb0d1a8bb8686b4bfaca3234f1ee7e49ed771a0259ad8b53dfc133e24906",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_new_01",
+    "arm": "partial-verifier",
+    "attempts": 1,
+    "final_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+    "full_pass": true,
+    "visible_pass": true,
+    "content_pass": true,
+    "score": 1.0,
+    "checks": {
+      "valid_json": true,
+      "exact_keys": true,
+      "title_string": true,
+      "title_length": true,
+      "bullet_strings": true,
+      "bullet_count": true,
+      "word_limit": true,
+      "required:Marsh": true,
+      "required:Reed": true,
+      "required:14": true,
+      "forbidden:Glitter": true
+    },
+    "total_prompt_tokens": 189,
+    "total_completion_tokens": 40,
+    "seconds": 1.9018005219986662,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": true,
+          "visible_pass": true,
+          "content_pass": true,
+          "score": 1.0,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": true,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Marsh": true,
+            "required:Reed": true,
+            "required:14": true,
+            "forbidden:Glitter": true
+          }
+        },
+        "checker": {
+          "kind": "visible",
+          "pass": true,
+          "violations": []
+        },
+        "prompt_tokens": 189,
+        "completion_tokens": 40,
+        "seconds": 1.9018005219986662,
+        "cache_hit": true,
+        "cache_key": "066ec707fd3b2b878010d892dda0eddd25b1d8ee79cc528f129b09fa08b93778",
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  {
+    "model": "cheap",
+    "task": "digest_new_01",
+    "arm": "full-verifier",
+    "attempts": 1,
+    "final_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+    "full_pass": true,
+    "visible_pass": true,
+    "content_pass": true,
+    "score": 1.0,
+    "checks": {
+      "valid_json": true,
+      "exact_keys": true,
+      "title_string": true,
+      "title_length": true,
+      "bullet_strings": true,
+      "bullet_count": true,
+      "word_limit": true,
+      "required:Marsh": true,
+      "required:Reed": true,
+      "required:14": true,
+      "forbidden:Glitter": true
+    },
+    "total_prompt_tokens": 189,
+    "total_completion_tokens": 40,
+    "seconds": 1.9018005219986662,
+    "history": [
+      {
+        "attempt": 1,
+        "output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "raw_output": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "effective_answer": "{\n  \"title\": \"Wetlands Desk Digest\",\n  \"bullets\": [\n    \"Marsh mapped 14 nesting sites.\",\n    \"Reed restored two ponds.\"\n  ]\n}",
+        "accepted_ok": false,
+        "grade": {
+          "full_pass": true,
+          "visible_pass": true,
+          "content_pass": true,
+          "score": 1.0,
+          "checks": {
+            "valid_json": true,
+            "exact_keys": true,
+            "title_string": true,
+            "title_length": true,
+            "bullet_strings": true,
+            "bullet_count": true,
+            "word_limit": true,
+            "required:Marsh": true,
+            "required:Reed": true,
+            "required:14": true,
+            "forbidden:Glitter": true
+          }
+        },
+        "checker": {
+          "kind": "full",
+          "pass": true,
+          "violations": []
+        },
+        "prompt_tokens": 189,
+        "completion_tokens": 40,
+        "seconds": 1.9018005219986662,
+        "cache_hit": true,
+        "cache_key": "066ec707fd3b2b878010d892dda0eddd25b1d8ee79cc528f129b09fa08b93778",
+        "finish_reason": "stop"
+      }
+    ]
+  }
+]

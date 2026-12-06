@@ -1,0 +1,19 @@
+scope,arm,attempt,n,cumulative_full_pass
+ref,self-critique,1,80,0.7875
+ref,self-critique,2,80,0.7875
+ref,self-critique,3,80,0.7875
+ref,partial-verifier,1,80,0.7875
+ref,partial-verifier,2,80,0.825
+ref,partial-verifier,3,80,0.8875
+ref,full-verifier,1,80,0.7875
+ref,full-verifier,2,80,0.825
+ref,full-verifier,3,80,0.8875
+pooled s1-s3,self-critique,1,240,0.8041666666666667
+pooled s1-s3,self-critique,2,240,0.8041666666666667
+pooled s1-s3,self-critique,3,240,0.8041666666666667
+pooled s1-s3,partial-verifier,1,240,0.8166666666666667
+pooled s1-s3,partial-verifier,2,240,0.8625
+pooled s1-s3,partial-verifier,3,240,0.9333333333333333
+pooled s1-s3,full-verifier,1,240,0.8
+pooled s1-s3,full-verifier,2,240,0.8625
+pooled s1-s3,full-verifier,3,240,0.9125

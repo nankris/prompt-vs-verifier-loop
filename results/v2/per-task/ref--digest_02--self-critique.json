@@ -1,0 +1,102 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_02",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove expanded documentation to 8 languages\",\n    \"Grove updated docs with 8 new language entries; Harbor maintenance scheduled for Friday\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": false,
+    "required:Forge": true,
+    "required:Grove": true,
+    "required:8": true,
+    "forbidden:Iris": true
+  },
+  "total_prompt_tokens": 494,
+  "total_completion_tokens": 58,
+  "seconds": 7.794576193002285,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove expanded documentation to 8 languages\",\n    \"Grove updated docs with 8 new language entries; Harbor maintenance scheduled for Friday\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove expanded documentation to 8 languages\",\n    \"Grove updated docs with 8 new language entries; Harbor maintenance scheduled for Friday\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove expanded documentation to 8 languages\",\n    \"Grove updated docs with 8 new language entries; Harbor maintenance scheduled for Friday\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Forge": true,
+          "required:Grove": true,
+          "required:8": true,
+          "forbidden:Iris": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 200,
+      "completion_tokens": 56,
+      "seconds": 6.784577963000629,
+      "cache_hit": true,
+      "cache_key": "2103f9eed226e8f3cf35674b25d7c2a73f1ce9e054f47dab9def5e557120053d",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove expanded documentation to 8 languages\",\n    \"Grove updated docs with 8 new language entries; Harbor maintenance scheduled for Friday\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Forge": true,
+          "required:Grove": true,
+          "required:8": true,
+          "forbidden:Iris": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 294,
+      "completion_tokens": 2,
+      "seconds": 1.0099982300016563,
+      "cache_hit": true,
+      "cache_key": "1b6f4382994bb46c0ad93dcb511ee70e5940b416bb9e846eeef83e4ed08f80c1",
+      "finish_reason": "stop"
+    }
+  ]
+}

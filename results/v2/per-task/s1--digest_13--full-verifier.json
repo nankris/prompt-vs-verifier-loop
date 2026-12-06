@@ -1,0 +1,183 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_13",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Brief: Flint evaluated 3 models\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.95,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Flint": true,
+    "required:3": true,
+    "required:Granite": true,
+    "required:12": true,
+    "required:Hearth": true,
+    "required:Jasper": true,
+    "forbidden:Islet": true,
+    "forbidden:Kestrel": true,
+    "position:1:Flint": true,
+    "position:2:Granite": true,
+    "position:3:Hearth": true,
+    "position:4:Jasper": true,
+    "title_prefix": true
+  },
+  "total_prompt_tokens": 1134,
+  "total_completion_tokens": 185,
+  "seconds": 23.51509015999909,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Brief: Model Evaluation Update\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Model Evaluation Update\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Model Evaluation Update\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.95,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Flint": true,
+          "required:3": true,
+          "required:Granite": true,
+          "required:12": true,
+          "required:Hearth": true,
+          "required:Jasper": true,
+          "forbidden:Islet": true,
+          "forbidden:Kestrel": true,
+          "position:1:Flint": true,
+          "position:2:Granite": true,
+          "position:3:Hearth": true,
+          "position:4:Jasper": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 279,
+      "completion_tokens": 61,
+      "seconds": 7.319731061999846,
+      "cache_hit": false,
+      "cache_key": "9a935281006ff454d4c89c513669274a0e400f81f5bef1905dceb3cda86030fe",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Brief: Model Evaluation Update\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Model Evaluation Update\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Model Evaluation Update\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.95,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Flint": true,
+          "required:3": true,
+          "required:Granite": true,
+          "required:12": true,
+          "required:Hearth": true,
+          "required:Jasper": true,
+          "forbidden:Islet": true,
+          "forbidden:Kestrel": true,
+          "position:1:Flint": true,
+          "position:2:Granite": true,
+          "position:3:Hearth": true,
+          "position:4:Jasper": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 378,
+      "completion_tokens": 61,
+      "seconds": 8.12318047000008,
+      "cache_hit": false,
+      "cache_key": "b1c2f273b9b2eb16f10b17854f5dea74c7604040b745f33243eee5499a85b65c",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Brief: Flint evaluated 3 models\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Flint evaluated 3 models\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Flint evaluated 3 models\",\n  \"bullets\": [\n    \"Flint evaluated 3 models\",\n    \"Granite found 12 contaminated samples\",\n    \"Hearth released corrected evaluation scripts\",\n    \"Jasper proposed a new scoring metric\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.95,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Flint": true,
+          "required:3": true,
+          "required:Granite": true,
+          "required:12": true,
+          "required:Hearth": true,
+          "required:Jasper": true,
+          "forbidden:Islet": true,
+          "forbidden:Kestrel": true,
+          "position:1:Flint": true,
+          "position:2:Granite": true,
+          "position:3:Hearth": true,
+          "position:4:Jasper": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 477,
+      "completion_tokens": 63,
+      "seconds": 8.072178627999165,
+      "cache_hit": false,
+      "cache_key": "c4e3796fdf41f8a1b0baac729f7ac93f166f5d8de4d3be812680ac53f3244f89",
+      "finish_reason": "stop"
+    }
+  ]
+}

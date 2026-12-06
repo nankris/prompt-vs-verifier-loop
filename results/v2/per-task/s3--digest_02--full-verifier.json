@@ -1,0 +1,106 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_02",
+  "arm": "full-verifier",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge compiler open licensed, Grove adds 8 languages to docs\",\n    \"Grove docs now cover 8 languages; Harbor maintenance Friday\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Forge": true,
+    "required:Grove": true,
+    "required:8": true,
+    "forbidden:Iris": true
+  },
+  "total_prompt_tokens": 495,
+  "total_completion_tokens": 104,
+  "seconds": 14.12072882800203,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove expanded documentation to 8 languages\",\n    \"Grove added 8 new language docs; Harbor maintenance scheduled for Friday\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove expanded documentation to 8 languages\",\n    \"Grove added 8 new language docs; Harbor maintenance scheduled for Friday\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove expanded documentation to 8 languages\",\n    \"Grove added 8 new language docs; Harbor maintenance scheduled for Friday\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Forge": true,
+          "required:Grove": true,
+          "required:8": true,
+          "forbidden:Iris": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "word_limit: Each bullet must have at most 10 whitespace-separated words."
+        ]
+      },
+      "prompt_tokens": 200,
+      "completion_tokens": 54,
+      "seconds": 6.844018366002274,
+      "cache_hit": false,
+      "cache_key": "0fec7aac008c415fd33a1b3971c8613b8aae013a5b5e6c5602bcc93e190eb096",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge compiler open licensed, Grove adds 8 languages to docs\",\n    \"Grove docs now cover 8 languages; Harbor maintenance Friday\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge compiler open licensed, Grove adds 8 languages to docs\",\n    \"Grove docs now cover 8 languages; Harbor maintenance Friday\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Open Tools Update\",\n  \"bullets\": [\n    \"Forge compiler open licensed, Grove adds 8 languages to docs\",\n    \"Grove docs now cover 8 languages; Harbor maintenance Friday\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Forge": true,
+          "required:Grove": true,
+          "required:8": true,
+          "forbidden:Iris": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 295,
+      "completion_tokens": 50,
+      "seconds": 7.276710461999755,
+      "cache_hit": false,
+      "cache_key": "90661aa99ab1b5271d1923ffdf6d810686c7f50a4b86124fd0292b7cb70afd4c",
+      "finish_reason": "stop"
+    }
+  ]
+}

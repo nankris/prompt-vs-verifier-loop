@@ -1,0 +1,21 @@
+scope,tasks,arm,n,full_pass
+ref,v1 tasks (40),plain,40,0.675
+ref,v1 tasks (40),designed-prompt,40,0.9
+ref,v1 tasks (40),self-critique,40,0.675
+ref,v1 tasks (40),partial-verifier,40,0.825
+ref,v1 tasks (40),full-verifier,40,0.825
+ref,new v2 tasks (40),plain,40,0.9
+ref,new v2 tasks (40),designed-prompt,40,0.95
+ref,new v2 tasks (40),self-critique,40,0.9
+ref,new v2 tasks (40),partial-verifier,40,0.95
+ref,new v2 tasks (40),full-verifier,40,0.95
+pooled s1-s3,v1 tasks (40),plain,120,0.7416666666666667
+pooled s1-s3,v1 tasks (40),designed-prompt,120,0.825
+pooled s1-s3,v1 tasks (40),self-critique,120,0.7333333333333333
+pooled s1-s3,v1 tasks (40),partial-verifier,120,0.8916666666666667
+pooled s1-s3,v1 tasks (40),full-verifier,120,0.8583333333333333
+pooled s1-s3,new v2 tasks (40),plain,120,0.9083333333333333
+pooled s1-s3,new v2 tasks (40),designed-prompt,120,0.9416666666666667
+pooled s1-s3,new v2 tasks (40),self-critique,120,0.875
+pooled s1-s3,new v2 tasks (40),partial-verifier,120,0.975
+pooled s1-s3,new v2 tasks (40),full-verifier,120,0.9666666666666667

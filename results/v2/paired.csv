@@ -1,0 +1,36 @@
+scope,base,arm,tasks,wins,losses,diff,p,ci_low,ci_high,test
+ref,plain,designed-prompt,80,13,2,0.1375,0.00738525390625,,,McNemar exact
+ref,plain,self-critique,80,0,0,0.0,1.0,,,McNemar exact
+ref,plain,partial-verifier,80,8,0,0.1,0.0078125,,,McNemar exact
+ref,plain,full-verifier,80,8,0,0.1,0.0078125,,,McNemar exact
+ref,designed-prompt,partial-verifier,80,5,8,-0.0375,0.5810546875,,,McNemar exact
+ref,designed-prompt,full-verifier,80,5,8,-0.0375,0.5810546875,,,McNemar exact
+ref,partial-verifier,full-verifier,80,0,0,0.0,1.0,,,McNemar exact
+s1,plain,designed-prompt,80,7,4,0.0375,0.548828125,,,McNemar exact
+s1,plain,self-critique,80,2,7,-0.0625,0.1796875,,,McNemar exact
+s1,plain,partial-verifier,80,9,2,0.0875,0.0654296875,,,McNemar exact
+s1,plain,full-verifier,80,7,5,0.025,0.7744140625,,,McNemar exact
+s1,designed-prompt,partial-verifier,80,8,4,0.05,0.3876953125,,,McNemar exact
+s1,designed-prompt,full-verifier,80,7,8,-0.0125,1.0,,,McNemar exact
+s1,partial-verifier,full-verifier,80,1,6,-0.0625,0.125,,,McNemar exact
+s2,plain,designed-prompt,80,12,3,0.1125,0.03515625,,,McNemar exact
+s2,plain,self-critique,80,4,4,0.0,1.0,,,McNemar exact
+s2,plain,partial-verifier,80,13,2,0.1375,0.00738525390625,,,McNemar exact
+s2,plain,full-verifier,80,16,3,0.1625,0.004425048828125,,,McNemar exact
+s2,designed-prompt,partial-verifier,80,7,5,0.025,0.7744140625,,,McNemar exact
+s2,designed-prompt,full-verifier,80,8,4,0.05,0.3876953125,,,McNemar exact
+s2,partial-verifier,full-verifier,80,4,2,0.025,0.6875,,,McNemar exact
+s3,plain,designed-prompt,80,7,5,0.025,0.7744140625,,,McNemar exact
+s3,plain,self-critique,80,5,5,0.0,1.0,,,McNemar exact
+s3,plain,partial-verifier,80,10,2,0.1,0.03857421875,,,McNemar exact
+s3,plain,full-verifier,80,9,3,0.075,0.14599609375,,,McNemar exact
+s3,designed-prompt,partial-verifier,80,8,2,0.075,0.109375,,,McNemar exact
+s3,designed-prompt,full-verifier,80,7,3,0.05,0.34375,,,McNemar exact
+s3,partial-verifier,full-verifier,80,0,2,-0.025,0.5,,,McNemar exact
+pooled s1-s3,plain,designed-prompt,80,18,6,0.05833333333333333,0.072,-6.938893903907229e-19,0.11666666666666665,per-task sign-flip permutation + task bootstrap CI
+pooled s1-s3,plain,self-critique,80,8,11,-0.020833333333333332,0.49915,-0.07083333333333333,0.024999999999999998,per-task sign-flip permutation + task bootstrap CI
+pooled s1-s3,plain,partial-verifier,80,19,4,0.10833333333333332,0.00185,0.04583333333333333,0.175,per-task sign-flip permutation + task bootstrap CI
+pooled s1-s3,plain,full-verifier,80,17,5,0.0875,0.00865,0.029166666666666664,0.15,per-task sign-flip permutation + task bootstrap CI
+pooled s1-s3,designed-prompt,partial-verifier,80,12,6,0.05,0.15775,-0.008333333333333331,0.1125,per-task sign-flip permutation + task bootstrap CI
+pooled s1-s3,designed-prompt,full-verifier,80,9,8,0.029166666666666667,0.46915,-0.03333333333333333,0.09583333333333334,per-task sign-flip permutation + task bootstrap CI
+pooled s1-s3,partial-verifier,full-verifier,80,5,9,-0.020833333333333332,0.34055,-0.05416666666666666,0.0125,per-task sign-flip permutation + task bootstrap CI

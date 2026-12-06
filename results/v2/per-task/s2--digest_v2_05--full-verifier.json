@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_05",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Moraine": true,
+    "required:Crevasse": true,
+    "required:Serac": true,
+    "required:9": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Moraine": true,
+    "position:2:Crevasse": true,
+    "position:3:Serac": true
+  },
+  "total_prompt_tokens": 232,
+  "total_completion_tokens": 48,
+  "seconds": 5.501894693003123,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Moraine": true,
+          "required:Crevasse": true,
+          "required:Serac": true,
+          "required:9": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Moraine": true,
+          "position:2:Crevasse": true,
+          "position:3:Serac": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 232,
+      "completion_tokens": 48,
+      "seconds": 5.501894693003123,
+      "cache_hit": false,
+      "cache_key": "bef680a7da2e86aa6d4935db02df60da8b26cb189db7802112ff6d5f03ef2a8d",
+      "finish_reason": "stop"
+    }
+  ]
+}

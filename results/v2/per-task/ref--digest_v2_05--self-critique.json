@@ -1,0 +1,117 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_05",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Moraine": true,
+    "required:Crevasse": true,
+    "required:Serac": true,
+    "required:9": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Moraine": true,
+    "position:2:Crevasse": true,
+    "position:3:Serac": true
+  },
+  "total_prompt_tokens": 550,
+  "total_completion_tokens": 50,
+  "seconds": 10.898495065001043,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Moraine": true,
+          "required:Crevasse": true,
+          "required:Serac": true,
+          "required:9": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Moraine": true,
+          "position:2:Crevasse": true,
+          "position:3:Serac": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 232,
+      "completion_tokens": 48,
+      "seconds": 9.767222143000254,
+      "cache_hit": true,
+      "cache_key": "0d94903d09f5dcd7a7acc98d3d48a6750098fa7e5353ef8053a5308f165a5566",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Glacier Activity Update\",\n  \"bullets\": [\n    \"Moraine measured 9 ice cores\",\n    \"Crevasse surveyed melt channels\",\n    \"Serac released radar scans\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Moraine": true,
+          "required:Crevasse": true,
+          "required:Serac": true,
+          "required:9": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Moraine": true,
+          "position:2:Crevasse": true,
+          "position:3:Serac": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 318,
+      "completion_tokens": 2,
+      "seconds": 1.1312729220007895,
+      "cache_hit": false,
+      "cache_key": "da5d38ff3a26780582b426b04d9123bdaa8dbce9191fda3bfe5ed405a3db888e",
+      "finish_reason": "stop"
+    }
+  ]
+}

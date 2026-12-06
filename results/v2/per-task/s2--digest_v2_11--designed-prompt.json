@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_11",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Pottery Day Update\",\n  \"bullets\": [\n    \"Kiln fired 52 glazed tiles today\",\n    \"Clay mixed new slip batches for testing\",\n    \"Wheel trained student throwers in session\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Kiln": true,
+    "required:Clay": true,
+    "required:Wheel": true,
+    "required:52": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Kiln": true,
+    "position:2:Clay": true,
+    "position:3:Wheel": true
+  },
+  "total_prompt_tokens": 373,
+  "total_completion_tokens": 55,
+  "seconds": 8.086634928997228,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Pottery Day Update\",\n  \"bullets\": [\n    \"Kiln fired 52 glazed tiles today\",\n    \"Clay mixed new slip batches for testing\",\n    \"Wheel trained student throwers in session\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Pottery Day Update\",\n  \"bullets\": [\n    \"Kiln fired 52 glazed tiles today\",\n    \"Clay mixed new slip batches for testing\",\n    \"Wheel trained student throwers in session\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Pottery Day Update\",\n  \"bullets\": [\n    \"Kiln fired 52 glazed tiles today\",\n    \"Clay mixed new slip batches for testing\",\n    \"Wheel trained student throwers in session\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Kiln": true,
+          "required:Clay": true,
+          "required:Wheel": true,
+          "required:52": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Kiln": true,
+          "position:2:Clay": true,
+          "position:3:Wheel": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 373,
+      "completion_tokens": 55,
+      "seconds": 8.086634928997228,
+      "cache_hit": false,
+      "cache_key": "96b943deff72be9e5d4829ee97743cc53af0b3e9a86d714a738e3cac23037a48",
+      "finish_reason": "stop"
+    }
+  ]
+}

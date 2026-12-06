@@ -1,0 +1,167 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_23",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"New Planting Tips & Garden Updates\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9375,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Trellis": true,
+    "required:Mulch": true,
+    "required:Hedge": true,
+    "required:10": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Trellis": true,
+    "position:2:Mulch": true,
+    "position:3:Hedge": true
+  },
+  "total_prompt_tokens": 999,
+  "total_completion_tokens": 190,
+  "seconds": 27.231684013997437,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Gardens Update: New Planting Tips\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Gardens Update: New Planting Tips\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Gardens Update: New Planting Tips\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9375,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Trellis": true,
+          "required:Mulch": true,
+          "required:Hedge": true,
+          "required:10": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Trellis": true,
+          "position:2:Mulch": true,
+          "position:3:Hedge": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 30 characters."
+        ]
+      },
+      "prompt_tokens": 231,
+      "completion_tokens": 64,
+      "seconds": 8.917207009002595,
+      "cache_hit": false,
+      "cache_key": "b7ca41a09a26e2859cf4f2499119c45954b90abe1088eee33cf284033433b54f",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Gardens Update: New Planting Tips\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Gardens Update: New Planting Tips\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Gardens Update: New Planting Tips\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9375,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Trellis": true,
+          "required:Mulch": true,
+          "required:Hedge": true,
+          "required:10": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Trellis": true,
+          "position:2:Mulch": true,
+          "position:3:Hedge": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 30 characters."
+        ]
+      },
+      "prompt_tokens": 333,
+      "completion_tokens": 64,
+      "seconds": 8.95057801999792,
+      "cache_hit": false,
+      "cache_key": "ca6ec13f53617972ebc6ced35101a73904f422a7610b5241553edcfe318e00b3",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"New Planting Tips & Garden Updates\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"New Planting Tips & Garden Updates\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"New Planting Tips & Garden Updates\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds for better support\",\n    \"Mulch tested compost blends to improve soil health\",\n    \"Hedge trimmed maze paths for seasonal maintenance\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9375,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Trellis": true,
+          "required:Mulch": true,
+          "required:Hedge": true,
+          "required:10": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Trellis": true,
+          "position:2:Mulch": true,
+          "position:3:Hedge": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 30 characters."
+        ]
+      },
+      "prompt_tokens": 435,
+      "completion_tokens": 62,
+      "seconds": 9.363898984996922,
+      "cache_hit": false,
+      "cache_key": "5462ae5419040ae6865314e322131ca459ac7e2a8f6bebd6e2d3474845660543",
+      "finish_reason": "stop"
+    }
+  ]
+}

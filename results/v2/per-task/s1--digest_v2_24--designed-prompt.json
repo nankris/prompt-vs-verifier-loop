@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_24",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Radio Fixes and Updates\",\n  \"bullets\": [\n    \"Antenna boosted 8 relay towers\",\n    \"Static filtered signal noise\",\n    \"Tuner released podcast archives\",\n    \"Dial repaired studio consoles\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Antenna": true,
+    "required:Static": true,
+    "required:Tuner": true,
+    "required:Dial": true,
+    "required:8": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Antenna": true,
+    "position:2:Static": true,
+    "position:3:Tuner": true,
+    "position:4:Dial": true
+  },
+  "total_prompt_tokens": 389,
+  "total_completion_tokens": 54,
+  "seconds": 8.034231657999044,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Radio Fixes and Updates\",\n  \"bullets\": [\n    \"Antenna boosted 8 relay towers\",\n    \"Static filtered signal noise\",\n    \"Tuner released podcast archives\",\n    \"Dial repaired studio consoles\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Radio Fixes and Updates\",\n  \"bullets\": [\n    \"Antenna boosted 8 relay towers\",\n    \"Static filtered signal noise\",\n    \"Tuner released podcast archives\",\n    \"Dial repaired studio consoles\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Radio Fixes and Updates\",\n  \"bullets\": [\n    \"Antenna boosted 8 relay towers\",\n    \"Static filtered signal noise\",\n    \"Tuner released podcast archives\",\n    \"Dial repaired studio consoles\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Antenna": true,
+          "required:Static": true,
+          "required:Tuner": true,
+          "required:Dial": true,
+          "required:8": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Antenna": true,
+          "position:2:Static": true,
+          "position:3:Tuner": true,
+          "position:4:Dial": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 389,
+      "completion_tokens": 54,
+      "seconds": 8.034231657999044,
+      "cache_hit": false,
+      "cache_key": "92ff7fa175e7740729e4ead7534ba4ef1981b4b248ccd9de82667ab19aeef1a9",
+      "finish_reason": "stop"
+    }
+  ]
+}

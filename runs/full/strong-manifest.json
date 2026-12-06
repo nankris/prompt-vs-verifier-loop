@@ -1,0 +1,23 @@
+{
+  "config": {
+    "version": 1,
+    "model": "strong",
+    "tasks_hash": "dac4d212071af56c754f65b442ebe60fd42453845ed335025d6d586c13a1ccfd",
+    "params": {
+      "temperature": 0,
+      "seed": 20261109,
+      "max_tokens": 500
+    },
+    "arms": [
+      "plain",
+      "designed-prompt",
+      "self-critique",
+      "partial-verifier",
+      "full-verifier"
+    ]
+  },
+  "complete": true,
+  "smoke": false,
+  "expected_rows": 200,
+  "started_at": "2026-11-09T22:45:15.777787+00:00"
+}

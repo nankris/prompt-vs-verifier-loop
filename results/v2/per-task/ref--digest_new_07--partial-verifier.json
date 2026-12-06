@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_new_07",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Water System Updates\",\n  \"bullets\": [\n    \"Brook inspected 16 treatment filters\",\n    \"Delta replaced leaking valves\",\n    \"Creek published reservoir readings\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Brook": true,
+    "required:Delta": true,
+    "required:Creek": true,
+    "required:16": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Brook": true,
+    "position:2:Delta": true,
+    "position:3:Creek": true
+  },
+  "total_prompt_tokens": 223,
+  "total_completion_tokens": 46,
+  "seconds": 6.7761369820000255,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Water System Updates\",\n  \"bullets\": [\n    \"Brook inspected 16 treatment filters\",\n    \"Delta replaced leaking valves\",\n    \"Creek published reservoir readings\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Water System Updates\",\n  \"bullets\": [\n    \"Brook inspected 16 treatment filters\",\n    \"Delta replaced leaking valves\",\n    \"Creek published reservoir readings\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Water System Updates\",\n  \"bullets\": [\n    \"Brook inspected 16 treatment filters\",\n    \"Delta replaced leaking valves\",\n    \"Creek published reservoir readings\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Brook": true,
+          "required:Delta": true,
+          "required:Creek": true,
+          "required:16": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Brook": true,
+          "position:2:Delta": true,
+          "position:3:Creek": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 223,
+      "completion_tokens": 46,
+      "seconds": 6.7761369820000255,
+      "cache_hit": true,
+      "cache_key": "f143b2af91caeebfca5a3f219ddb18eb4f907a637e83ee7493f5c48da5efde9f",
+      "finish_reason": "stop"
+    }
+  ]
+}

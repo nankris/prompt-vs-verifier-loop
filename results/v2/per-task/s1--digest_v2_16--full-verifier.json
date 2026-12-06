@@ -1,0 +1,106 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_16",
+  "arm": "full-verifier",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Falcon, Marten, and Vole Updates\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the meadow\",\n    \"Marten cleared nesting boxes; voles counted burrows\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Falcon": true,
+    "required:Marten": true,
+    "required:33": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 479,
+  "total_completion_tokens": 116,
+  "seconds": 16.899386545996094,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Wildlife Updates: Birds, Marten, and Voles\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the meadow\",\n    \"Marten cleared nesting boxes; voles counted burrows\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Wildlife Updates: Birds, Marten, and Voles\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the meadow\",\n    \"Marten cleared nesting boxes; voles counted burrows\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Wildlife Updates: Birds, Marten, and Voles\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the meadow\",\n    \"Marten cleared nesting boxes; voles counted burrows\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Falcon": true,
+          "required:Marten": true,
+          "required:33": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 191,
+      "completion_tokens": 59,
+      "seconds": 7.9352226499977405,
+      "cache_hit": false,
+      "cache_key": "8b382749d6132d29153d6bf641a838cf52c333e7fda1c65a5cd23bd63791f91c",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Falcon, Marten, and Vole Updates\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the meadow\",\n    \"Marten cleared nesting boxes; voles counted burrows\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Falcon, Marten, and Vole Updates\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the meadow\",\n    \"Marten cleared nesting boxes; voles counted burrows\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Falcon, Marten, and Vole Updates\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the meadow\",\n    \"Marten cleared nesting boxes; voles counted burrows\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Falcon": true,
+          "required:Marten": true,
+          "required:33": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 288,
+      "completion_tokens": 57,
+      "seconds": 8.964163895998354,
+      "cache_hit": false,
+      "cache_key": "cfc04b39b80de8b6fe64f8730d767da9531370d7672d27b965be8582a7085eff",
+      "finish_reason": "stop"
+    }
+  ]
+}

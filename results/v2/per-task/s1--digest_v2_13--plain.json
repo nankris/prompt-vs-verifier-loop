@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_13",
+  "arm": "plain",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Rye Batch Update: 75 Loaves Tested\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with Crust humidity data\",\n    \"Crumb shared starter notes; gluten tested flour blends\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rye": true,
+    "required:Crust": true,
+    "required:75": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 189,
+  "total_completion_tokens": 58,
+  "seconds": 8.302551278000465,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Rye Batch Update: 75 Loaves Tested\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with Crust humidity data\",\n    \"Crumb shared starter notes; gluten tested flour blends\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Rye Batch Update: 75 Loaves Tested\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with Crust humidity data\",\n    \"Crumb shared starter notes; gluten tested flour blends\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Rye Batch Update: 75 Loaves Tested\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with Crust humidity data\",\n    \"Crumb shared starter notes; gluten tested flour blends\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rye": true,
+          "required:Crust": true,
+          "required:75": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 189,
+      "completion_tokens": 58,
+      "seconds": 8.302551278000465,
+      "cache_hit": false,
+      "cache_key": "13c3b96ac7a315f64a899ea498a8d49ec639eb417f82c907cd96ce46cafea270",
+      "finish_reason": "stop"
+    }
+  ]
+}

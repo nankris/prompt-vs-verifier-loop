@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_16",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the morning survey\",\n    \"Marten cleared nesting boxes near the meadow\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Falcon": true,
+    "required:Marten": true,
+    "required:33": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 306,
+  "total_completion_tokens": 49,
+  "seconds": 6.4341659559977415,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the morning survey\",\n    \"Marten cleared nesting boxes near the meadow\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the morning survey\",\n    \"Marten cleared nesting boxes near the meadow\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the morning survey\",\n    \"Marten cleared nesting boxes near the meadow\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Falcon": true,
+          "required:Marten": true,
+          "required:33": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 306,
+      "completion_tokens": 49,
+      "seconds": 6.4341659559977415,
+      "cache_hit": false,
+      "cache_key": "2ac500fb50c4b30646f2b425836a03393c81e1fa57cea070bd4684e5523ea650",
+      "finish_reason": "stop"
+    }
+  ]
+}

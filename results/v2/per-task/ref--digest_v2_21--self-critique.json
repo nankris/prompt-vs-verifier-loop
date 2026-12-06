@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_21",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Clinic Daily Updates\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Triage": true,
+    "required:Pulse": true,
+    "required:Suture": true,
+    "required:Remedy": true,
+    "required:58": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Triage": true,
+    "position:2:Pulse": true,
+    "position:3:Suture": true,
+    "position:4:Remedy": true
+  },
+  "total_prompt_tokens": 576,
+  "total_completion_tokens": 60,
+  "seconds": 11.902944656001637,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Clinic Daily Updates\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Clinic Daily Updates\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Clinic Daily Updates\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Triage": true,
+          "required:Pulse": true,
+          "required:Suture": true,
+          "required:Remedy": true,
+          "required:58": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Triage": true,
+          "position:2:Pulse": true,
+          "position:3:Suture": true,
+          "position:4:Remedy": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 240,
+      "completion_tokens": 58,
+      "seconds": 10.70613948600112,
+      "cache_hit": true,
+      "cache_key": "3a83735693959b03a180cf3eef96f00347e89395164cf15754e7677082627d17",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Clinic Daily Updates\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Triage": true,
+          "required:Pulse": true,
+          "required:Suture": true,
+          "required:Remedy": true,
+          "required:58": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Triage": true,
+          "position:2:Pulse": true,
+          "position:3:Suture": true,
+          "position:4:Remedy": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 336,
+      "completion_tokens": 2,
+      "seconds": 1.1968051700005162,
+      "cache_hit": false,
+      "cache_key": "a82b6e278e1edf8da1fea2cbf01f317bf5dde79f2454c23a429b133519df892e",
+      "finish_reason": "stop"
+    }
+  ]
+}

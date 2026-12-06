@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_31",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Zamboni": true,
+    "required:Skate": true,
+    "required:22": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 193,
+  "total_completion_tokens": 45,
+  "seconds": 10.392884962000608,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Rink Updates Today\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Zamboni": true,
+          "required:Skate": true,
+          "required:22": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 193,
+      "completion_tokens": 45,
+      "seconds": 10.392884962000608,
+      "cache_hit": true,
+      "cache_key": "2a6140934033a7926dbdea2315b281e1b790bfe2f446f2113ee969c38c7e6f21",
+      "finish_reason": "stop"
+    }
+  ]
+}

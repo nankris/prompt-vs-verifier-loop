@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_02",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Forge and Grove updates\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove added 8 new languages\",\n    \"Grove documentation now includes 8 supported languages\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": false,
+    "required:Forge": true,
+    "required:Grove": true,
+    "required:8": true,
+    "forbidden:Iris": true
+  },
+  "total_prompt_tokens": 324,
+  "total_completion_tokens": 49,
+  "seconds": 8.568425274999754,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Forge and Grove updates\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove added 8 new languages\",\n    \"Grove documentation now includes 8 supported languages\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Forge and Grove updates\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove added 8 new languages\",\n    \"Grove documentation now includes 8 supported languages\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Forge and Grove updates\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove added 8 new languages\",\n    \"Grove documentation now includes 8 supported languages\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Forge": true,
+          "required:Grove": true,
+          "required:8": true,
+          "forbidden:Iris": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": false,
+        "violations": []
+      },
+      "prompt_tokens": 324,
+      "completion_tokens": 49,
+      "seconds": 8.568425274999754,
+      "cache_hit": false,
+      "cache_key": "1ac312c9084f3a191758e709a488cac937e5a45afe34680f4d10fbe87327d4b2",
+      "finish_reason": "stop"
+    }
+  ]
+}

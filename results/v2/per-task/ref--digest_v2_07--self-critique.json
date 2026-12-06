@@ -1,0 +1,102 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_07",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Volcano Updates: Magma, Caldera Activity\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Magma": true,
+    "required:Caldera": true,
+    "required:6": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 462,
+  "total_completion_tokens": 52,
+  "seconds": 10.43954039899836,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Volcano Updates: Magma, Caldera Activity\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Volcano Updates: Magma, Caldera Activity\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Volcano Updates: Magma, Caldera Activity\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Magma": true,
+          "required:Caldera": true,
+          "required:6": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 187,
+      "completion_tokens": 50,
+      "seconds": 9.483757844998763,
+      "cache_hit": true,
+      "cache_key": "9f4281b0ca1f5877e6181e6e8e3278b2e5c033146ac04dd69238375387391d9f",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Volcano Updates: Magma, Caldera Activity\",\n  \"bullets\": [\n    \"Magma installed 6 gas monitors for safety\",\n    \"Caldera mapped vent openings with new data\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Magma": true,
+          "required:Caldera": true,
+          "required:6": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 275,
+      "completion_tokens": 2,
+      "seconds": 0.9557825539995974,
+      "cache_hit": false,
+      "cache_key": "e01b2246b9a1e315119db93434e9a96eaeef8abf4ad99fafcf2deac1f0c80a20",
+      "finish_reason": "stop"
+    }
+  ]
+}

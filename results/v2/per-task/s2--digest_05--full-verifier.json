@@ -1,0 +1,106 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_05",
+  "arm": "full-verifier",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study with 5 microphones and Sable\",\n    \"Sable shared scripts with Rill and 5 team members\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rill": true,
+    "required:5": true,
+    "required:Sable": true,
+    "forbidden:Umber": true
+  },
+  "total_prompt_tokens": 498,
+  "total_completion_tokens": 107,
+  "seconds": 20.10853979499734,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts with Rill and 5 team members\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts with Rill and 5 team members\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts with Rill and 5 team members\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Rill": true,
+          "required:5": true,
+          "required:Sable": true,
+          "forbidden:Umber": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "word_limit: Each bullet must have at most 9 whitespace-separated words."
+        ]
+      },
+      "prompt_tokens": 201,
+      "completion_tokens": 56,
+      "seconds": 10.945642916998622,
+      "cache_hit": false,
+      "cache_key": "9baee40def885cfeb0e236c490008145190e0c2e6ad9480df9d6e4ab7173b729",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study with 5 microphones and Sable\",\n    \"Sable shared scripts with Rill and 5 team members\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study with 5 microphones and Sable\",\n    \"Sable shared scripts with Rill and 5 team members\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study with 5 microphones and Sable\",\n    \"Sable shared scripts with Rill and 5 team members\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rill": true,
+          "required:5": true,
+          "required:Sable": true,
+          "forbidden:Umber": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 297,
+      "completion_tokens": 51,
+      "seconds": 9.162896877998719,
+      "cache_hit": false,
+      "cache_key": "255bcec73a3e3bf0b5bbab9acd321ad713ec85af137e7250388e29816906eb23",
+      "finish_reason": "stop"
+    }
+  ]
+}

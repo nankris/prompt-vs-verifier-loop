@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_22",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Chess Daily Highlights\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rook": true,
+    "required:Bishop": true,
+    "required:16": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 185,
+  "total_completion_tokens": 45,
+  "seconds": 5.124588335998851,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Chess Daily Highlights\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Chess Daily Highlights\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Chess Daily Highlights\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rook": true,
+          "required:Bishop": true,
+          "required:16": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 185,
+      "completion_tokens": 45,
+      "seconds": 5.124588335998851,
+      "cache_hit": false,
+      "cache_key": "404e744620878c841f772616e5d446205305c5e58998691eb8d13076a0297924",
+      "finish_reason": "stop"
+    }
+  ]
+}

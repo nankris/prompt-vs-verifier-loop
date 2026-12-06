@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_17",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Press Updates Today\",\n  \"bullets\": [\n    \"Platen printed 2,000 posters\",\n    \"Roller cleaned ink trays\",\n    \"Plate etched new stamps\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Platen": true,
+    "required:Roller": true,
+    "required:Plate": true,
+    "required:2,000": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Platen": true,
+    "position:2:Roller": true,
+    "position:3:Plate": true
+  },
+  "total_prompt_tokens": 379,
+  "total_completion_tokens": 49,
+  "seconds": 9.659340580999924,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Press Updates Today\",\n  \"bullets\": [\n    \"Platen printed 2,000 posters\",\n    \"Roller cleaned ink trays\",\n    \"Plate etched new stamps\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Press Updates Today\",\n  \"bullets\": [\n    \"Platen printed 2,000 posters\",\n    \"Roller cleaned ink trays\",\n    \"Plate etched new stamps\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Press Updates Today\",\n  \"bullets\": [\n    \"Platen printed 2,000 posters\",\n    \"Roller cleaned ink trays\",\n    \"Plate etched new stamps\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Platen": true,
+          "required:Roller": true,
+          "required:Plate": true,
+          "required:2,000": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Platen": true,
+          "position:2:Roller": true,
+          "position:3:Plate": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 379,
+      "completion_tokens": 49,
+      "seconds": 9.659340580999924,
+      "cache_hit": false,
+      "cache_key": "aa5bb457a8235d0f287af3c4f3c432d38592b7612918dd3b08b08a2eb1423f42",
+      "finish_reason": "stop"
+    }
+  ]
+}

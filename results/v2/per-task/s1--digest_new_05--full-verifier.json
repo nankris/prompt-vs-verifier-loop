@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_new_05",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for kids\",\n    \"Page extended weekend hours to 8 PM\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Shelf": true,
+    "required:Page": true,
+    "required:80": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 184,
+  "total_completion_tokens": 46,
+  "seconds": 6.17983937200006,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for kids\",\n    \"Page extended weekend hours to 8 PM\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for kids\",\n    \"Page extended weekend hours to 8 PM\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for kids\",\n    \"Page extended weekend hours to 8 PM\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Shelf": true,
+          "required:Page": true,
+          "required:80": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 184,
+      "completion_tokens": 46,
+      "seconds": 6.17983937200006,
+      "cache_hit": false,
+      "cache_key": "cb1c142c8062b3b845e8a291dd601ee793ae214a943e409dc595475e3ed1e27f",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_22",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Chess Icons Share Updates\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rook": true,
+    "required:Bishop": true,
+    "required:16": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 454,
+  "total_completion_tokens": 48,
+  "seconds": 7.699870192001981,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Chess Icons Share Updates\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Chess Icons Share Updates\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Chess Icons Share Updates\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rook": true,
+          "required:Bishop": true,
+          "required:16": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 185,
+      "completion_tokens": 46,
+      "seconds": 6.849619434000488,
+      "cache_hit": false,
+      "cache_key": "808e057443e21b8b2648a37709de8651a931bba17fe5bae58bc9bac35dc47717",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Chess Icons Share Updates\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches with great success\",\n    \"Bishop recorded opening studies and shared insights\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rook": true,
+          "required:Bishop": true,
+          "required:16": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 269,
+      "completion_tokens": 2,
+      "seconds": 0.8502507580014935,
+      "cache_hit": false,
+      "cache_key": "0b38a946cc3002cbc9436c843429ee16ee4de474f184e67d16b0524e8bc84d43",
+      "finish_reason": "stop"
+    }
+  ]
+}

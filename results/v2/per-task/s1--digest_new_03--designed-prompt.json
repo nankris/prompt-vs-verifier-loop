@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_new_03",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Archives Update: Maps, Bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with care\",\n    \"Ledger repaired damaged bindings securely\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Folio": true,
+    "required:Ledger": true,
+    "required:23": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 302,
+  "total_completion_tokens": 47,
+  "seconds": 7.716950603000441,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Archives Update: Maps, Bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with care\",\n    \"Ledger repaired damaged bindings securely\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Archives Update: Maps, Bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with care\",\n    \"Ledger repaired damaged bindings securely\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Archives Update: Maps, Bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with care\",\n    \"Ledger repaired damaged bindings securely\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 302,
+      "completion_tokens": 47,
+      "seconds": 7.716950603000441,
+      "cache_hit": false,
+      "cache_key": "61f43b473c94fda3b584720fe4d2650a4eefb724172693a15e0dc48ac2fc478c",
+      "finish_reason": "stop"
+    }
+  ]
+}

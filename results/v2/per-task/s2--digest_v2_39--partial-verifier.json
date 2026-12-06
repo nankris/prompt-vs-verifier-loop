@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_39",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Zoo Animals Update\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Lemur": true,
+    "required:Tapir": true,
+    "required:Okapi": true,
+    "required:Gibbon": true,
+    "required:9": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Lemur": true,
+    "position:2:Tapir": true,
+    "position:3:Okapi": true,
+    "position:4:Gibbon": true
+  },
+  "total_prompt_tokens": 241,
+  "total_completion_tokens": 57,
+  "seconds": 7.521561844001553,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Zoo Animals Update\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Zoo Animals Update\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Zoo Animals Update\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Lemur": true,
+          "required:Tapir": true,
+          "required:Okapi": true,
+          "required:Gibbon": true,
+          "required:9": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Lemur": true,
+          "position:2:Tapir": true,
+          "position:3:Okapi": true,
+          "position:4:Gibbon": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 241,
+      "completion_tokens": 57,
+      "seconds": 7.521561844001553,
+      "cache_hit": false,
+      "cache_key": "f26885b9fbbb97b1466903ca5844dd7618360cced6ae9f4b327c0bfb1e00a263",
+      "finish_reason": "stop"
+    }
+  ]
+}

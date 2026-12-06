@@ -1,0 +1,145 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_05",
+  "arm": "partial-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated study using 5 microphones and Sable's scripts\",\n    \"Sable shared scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rill": true,
+    "required:5": true,
+    "required:Sable": true,
+    "forbidden:Umber": true
+  },
+  "total_prompt_tokens": 891,
+  "total_completion_tokens": 164,
+  "seconds": 22.995000040000377,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Rill": true,
+          "required:5": true,
+          "required:Sable": true,
+          "forbidden:Umber": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "word_limit: Each bullet must have at most 9 whitespace-separated words."
+        ]
+      },
+      "prompt_tokens": 201,
+      "completion_tokens": 56,
+      "seconds": 6.89701041599983,
+      "cache_hit": false,
+      "cache_key": "23b5689ea3995154040b1bb1403c24a4d3143973672ba95c671dccb81d3a3e7d",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study with 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study with 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study with 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Rill": true,
+          "required:5": true,
+          "required:Sable": true,
+          "forbidden:Umber": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "word_limit: Each bullet must have at most 9 whitespace-separated words."
+        ]
+      },
+      "prompt_tokens": 297,
+      "completion_tokens": 56,
+      "seconds": 6.962106722001408,
+      "cache_hit": false,
+      "cache_key": "4a4774f0674ee5c2ae41944732c523c6298ceff1b36680f0a3e27c726e479b5b",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated study using 5 microphones and Sable's scripts\",\n    \"Sable shared scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated study using 5 microphones and Sable's scripts\",\n    \"Sable shared scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated study using 5 microphones and Sable's scripts\",\n    \"Sable shared scripts; Rill tested 5 microphone setup\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rill": true,
+          "required:5": true,
+          "required:Sable": true,
+          "forbidden:Umber": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 393,
+      "completion_tokens": 52,
+      "seconds": 9.135882901999139,
+      "cache_hit": false,
+      "cache_key": "a7b28a3de29d1b55aa09e41a7919465be81967f82f5d1e5375b9feca16e1e48e",
+      "finish_reason": "stop"
+    }
+  ]
+}

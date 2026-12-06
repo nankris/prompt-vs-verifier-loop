@@ -1,0 +1,117 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_26",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Dune": true,
+    "required:Oasis": true,
+    "required:Mirage": true,
+    "required:20": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Dune": true,
+    "position:2:Oasis": true,
+    "position:3:Mirage": true
+  },
+  "total_prompt_tokens": 541,
+  "total_completion_tokens": 51,
+  "seconds": 9.937774226000329,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Dune": true,
+          "required:Oasis": true,
+          "required:Mirage": true,
+          "required:20": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Dune": true,
+          "position:2:Oasis": true,
+          "position:3:Mirage": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 227,
+      "completion_tokens": 49,
+      "seconds": 8.772468471999673,
+      "cache_hit": true,
+      "cache_key": "62957a8886a7b1180759a305fe7d4eeb1f07307129722ac63a1411fc9328bc7c",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Dune": true,
+          "required:Oasis": true,
+          "required:Mirage": true,
+          "required:20": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Dune": true,
+          "position:2:Oasis": true,
+          "position:3:Mirage": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 314,
+      "completion_tokens": 2,
+      "seconds": 1.1653057540006557,
+      "cache_hit": false,
+      "cache_key": "a959ffa2d738d88357cf3f86e551a648ab30a97ef86a04e9d322dc2e1fc61cf5",
+      "finish_reason": "stop"
+    }
+  ]
+}

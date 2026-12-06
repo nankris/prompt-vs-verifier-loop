@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_22",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Chess Desk Daily Highlights\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches successfully\",\n    \"Bishop recorded opening studies and analyzed moves\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rook": true,
+    "required:Bishop": true,
+    "required:16": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 185,
+  "total_completion_tokens": 44,
+  "seconds": 7.249439008000991,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Chess Desk Daily Highlights\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches successfully\",\n    \"Bishop recorded opening studies and analyzed moves\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Chess Desk Daily Highlights\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches successfully\",\n    \"Bishop recorded opening studies and analyzed moves\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Chess Desk Daily Highlights\",\n  \"bullets\": [\n    \"Rook hosted 16 junior matches successfully\",\n    \"Bishop recorded opening studies and analyzed moves\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rook": true,
+          "required:Bishop": true,
+          "required:16": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 185,
+      "completion_tokens": 44,
+      "seconds": 7.249439008000991,
+      "cache_hit": true,
+      "cache_key": "9d9b2c2f8c62f23818c7c5477630f600c79dc9da5fbacce650dbafe7ef50a043",
+      "finish_reason": "stop"
+    }
+  ]
+}

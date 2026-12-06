@@ -1,0 +1,147 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_new_03",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Folio scanned 23 maps. Ledger repaired bindings.\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps\",\n    \"Ledger repaired damaged bindings\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Folio": true,
+    "required:Ledger": true,
+    "required:23": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 828,
+  "total_completion_tokens": 147,
+  "seconds": 19.140001123998445,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps for preservation\",\n    \"Ledger repaired damaged bindings and indexed oral histories\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps for preservation\",\n    \"Ledger repaired damaged bindings and indexed oral histories\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps for preservation\",\n    \"Ledger repaired damaged bindings and indexed oral histories\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 187,
+      "completion_tokens": 53,
+      "seconds": 6.754160815000432,
+      "cache_hit": false,
+      "cache_key": "7ed1bda34bfa65a27a69092f896daae13db70c06a5380d842b6ac36b09aef220",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Folio scanned 23 maps. Ledger repaired bindings.\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps\",\n    \"Ledger repaired damaged bindings\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Folio scanned 23 maps. Ledger repaired bindings.\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps\",\n    \"Ledger repaired damaged bindings\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Folio scanned 23 maps. Ledger repaired bindings.\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps\",\n    \"Ledger repaired damaged bindings\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 278,
+      "completion_tokens": 47,
+      "seconds": 6.250097636999271,
+      "cache_hit": false,
+      "cache_key": "e1bf675b415bb96f390243c08f57107435b5ee0b9e683a858b6a5cf30cde88b1",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Folio scanned 23 maps. Ledger repaired bindings.\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps\",\n    \"Ledger repaired damaged bindings\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Folio scanned 23 maps. Ledger repaired bindings.\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps\",\n    \"Ledger repaired damaged bindings\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Folio scanned 23 maps. Ledger repaired bindings.\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps\",\n    \"Ledger repaired damaged bindings\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 363,
+      "completion_tokens": 47,
+      "seconds": 6.135742671998742,
+      "cache_hit": false,
+      "cache_key": "5743efe5ae8bc7e1951d8052990776c0eea58002d720c1cb5b868dea31bd1093",
+      "finish_reason": "stop"
+    }
+  ]
+}

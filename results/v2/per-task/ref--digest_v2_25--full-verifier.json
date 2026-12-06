@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_25",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Lighthouse Updates Today\",\n  \"bullets\": [\n    \"Beacon replaced 5 lamp lenses successfully\",\n    \"Keeper logged storm reports and tested backup batteries\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Beacon": true,
+    "required:Keeper": true,
+    "required:5": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 185,
+  "total_completion_tokens": 43,
+  "seconds": 8.142314422999334,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Lighthouse Updates Today\",\n  \"bullets\": [\n    \"Beacon replaced 5 lamp lenses successfully\",\n    \"Keeper logged storm reports and tested backup batteries\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Lighthouse Updates Today\",\n  \"bullets\": [\n    \"Beacon replaced 5 lamp lenses successfully\",\n    \"Keeper logged storm reports and tested backup batteries\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Lighthouse Updates Today\",\n  \"bullets\": [\n    \"Beacon replaced 5 lamp lenses successfully\",\n    \"Keeper logged storm reports and tested backup batteries\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Beacon": true,
+          "required:Keeper": true,
+          "required:5": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 185,
+      "completion_tokens": 43,
+      "seconds": 8.142314422999334,
+      "cache_hit": true,
+      "cache_key": "df14528c4d72432642f41442a629417de73ee7f0bb43214e56c3784118d87cc6",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_35",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Stadium Upgrades Today\",\n  \"bullets\": [\n    \"Turf reseeded 2 playing fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Turf": true,
+    "required:Bleacher": true,
+    "required:Scoreboard": true,
+    "required:2": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Turf": true,
+    "position:2:Bleacher": true,
+    "position:3:Scoreboard": true
+  },
+  "total_prompt_tokens": 547,
+  "total_completion_tokens": 53,
+  "seconds": 7.605800035002176,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Stadium Upgrades Today\",\n  \"bullets\": [\n    \"Turf reseeded 2 playing fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Stadium Upgrades Today\",\n  \"bullets\": [\n    \"Turf reseeded 2 playing fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Stadium Upgrades Today\",\n  \"bullets\": [\n    \"Turf reseeded 2 playing fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Turf": true,
+          "required:Bleacher": true,
+          "required:Scoreboard": true,
+          "required:2": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Turf": true,
+          "position:2:Bleacher": true,
+          "position:3:Scoreboard": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 229,
+      "completion_tokens": 51,
+      "seconds": 6.767038096000761,
+      "cache_hit": false,
+      "cache_key": "305e749eabf17f0f887a05700df445f4ae52e157503d81cb0e0862f6dbe3d60c",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Stadium Upgrades Today\",\n  \"bullets\": [\n    \"Turf reseeded 2 playing fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Turf": true,
+          "required:Bleacher": true,
+          "required:Scoreboard": true,
+          "required:2": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Turf": true,
+          "position:2:Bleacher": true,
+          "position:3:Scoreboard": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 318,
+      "completion_tokens": 2,
+      "seconds": 0.8387619390014152,
+      "cache_hit": false,
+      "cache_key": "8a407b5198fb78c85b1db6527295dd532dd9aeca5fce3a86a027a2d993088313",
+      "finish_reason": "stop"
+    }
+  ]
+}

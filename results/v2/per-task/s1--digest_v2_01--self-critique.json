@@ -1,0 +1,102 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_01",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Orchid Discovery and Greenhouse Fix\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids in the collection\",\n    \"Moss repaired greenhouse vents to protect plants\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Fern": true,
+    "required:Moss": true,
+    "required:21": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 468,
+  "total_completion_tokens": 54,
+  "seconds": 7.0236720080010855,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Orchid Discovery and Greenhouse Fix\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids in the collection\",\n    \"Moss repaired greenhouse vents to protect plants\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Orchid Discovery and Greenhouse Fix\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids in the collection\",\n    \"Moss repaired greenhouse vents to protect plants\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Orchid Discovery and Greenhouse Fix\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids in the collection\",\n    \"Moss repaired greenhouse vents to protect plants\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Fern": true,
+          "required:Moss": true,
+          "required:21": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 189,
+      "completion_tokens": 52,
+      "seconds": 6.185014750000846,
+      "cache_hit": false,
+      "cache_key": "172fbefd5b276803c62f1c95a8b9a556a189551ca74bbe8abd7c5bdf3f9a6a76",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Orchid Discovery and Greenhouse Fix\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids in the collection\",\n    \"Moss repaired greenhouse vents to protect plants\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Fern": true,
+          "required:Moss": true,
+          "required:21": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 279,
+      "completion_tokens": 2,
+      "seconds": 0.8386572580002394,
+      "cache_hit": false,
+      "cache_key": "461a8a3ea4e4fa387a1f7e044e2b64e9e5f25e75f49d6f46b82eba1d0cd3e116",
+      "finish_reason": "stop"
+    }
+  ]
+}

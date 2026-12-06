@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_30",
+  "arm": "plain",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rudder": true,
+    "required:Aileron": true,
+    "required:Flap": true,
+    "required:Throttle": true,
+    "required:6": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Rudder": true,
+    "position:2:Aileron": true,
+    "position:3:Flap": true,
+    "position:4:Throttle": true
+  },
+  "total_prompt_tokens": 243,
+  "total_completion_tokens": 58,
+  "seconds": 8.760462578997249,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Aviation Systems Update\",\n  \"bullets\": [\n    \"Rudder inspected 6 glider wings\",\n    \"Aileron tested control cables\",\n    \"Flap published runway notices\",\n    \"Throttle repaired hangar doors\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rudder": true,
+          "required:Aileron": true,
+          "required:Flap": true,
+          "required:Throttle": true,
+          "required:6": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Rudder": true,
+          "position:2:Aileron": true,
+          "position:3:Flap": true,
+          "position:4:Throttle": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 243,
+      "completion_tokens": 58,
+      "seconds": 8.760462578997249,
+      "cache_hit": false,
+      "cache_key": "57845611d57e1262e181cb0af1a8902a94aad78e73cad5aa2b1546ea3d90cb0f",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_21",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Clinic Daily Update\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Triage": true,
+    "required:Pulse": true,
+    "required:Suture": true,
+    "required:Remedy": true,
+    "required:58": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Triage": true,
+    "position:2:Pulse": true,
+    "position:3:Suture": true,
+    "position:4:Remedy": true
+  },
+  "total_prompt_tokens": 399,
+  "total_completion_tokens": 58,
+  "seconds": 7.6761261239989835,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Clinic Daily Update\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Clinic Daily Update\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Clinic Daily Update\",\n  \"bullets\": [\n    \"Triage screened 58 volunteers\",\n    \"Pulse calibrated blood monitors\",\n    \"Suture restocked first-aid kits\",\n    \"Remedy published vaccine schedules\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Triage": true,
+          "required:Pulse": true,
+          "required:Suture": true,
+          "required:Remedy": true,
+          "required:58": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Triage": true,
+          "position:2:Pulse": true,
+          "position:3:Suture": true,
+          "position:4:Remedy": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 399,
+      "completion_tokens": 58,
+      "seconds": 7.6761261239989835,
+      "cache_hit": false,
+      "cache_key": "347143d12be43c123b7066a3ad23bd2f77b00c12112c69f7654bf944b7defda2",
+      "finish_reason": "stop"
+    }
+  ]
+}

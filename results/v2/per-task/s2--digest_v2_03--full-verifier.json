@@ -1,0 +1,173 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_03",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\"title\":\"Daily Bridge Check\",\"bullets\":[\"Truss inspected 13 steel spans\",\"Girder replaced worn bearings\",\"Arch published load reports\",\"Cable tightened suspension anchors\"]}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Truss": true,
+    "required:Girder": true,
+    "required:Arch": true,
+    "required:Cable": true,
+    "required:13": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Truss": true,
+    "position:2:Girder": true,
+    "position:3:Arch": true,
+    "position:4:Cable": true
+  },
+  "total_prompt_tokens": 987,
+  "total_completion_tokens": 148,
+  "seconds": 18.67207583599884,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Bridge Maintenance Update\",\n  \"bullets\": [\n    \"Truss inspected 13 steel spans\",\n    \"Girder replaced worn bearings\",\n    \"Arch published load reports\",\n    \"Cable tightened suspension anchors\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Bridge Maintenance Update\",\n  \"bullets\": [\n    \"Truss inspected 13 steel spans\",\n    \"Girder replaced worn bearings\",\n    \"Arch published load reports\",\n    \"Cable tightened suspension anchors\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Bridge Maintenance Update\",\n  \"bullets\": [\n    \"Truss inspected 13 steel spans\",\n    \"Girder replaced worn bearings\",\n    \"Arch published load reports\",\n    \"Cable tightened suspension anchors\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9444444444444444,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Truss": true,
+          "required:Girder": true,
+          "required:Arch": true,
+          "required:Cable": true,
+          "required:13": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Truss": true,
+          "position:2:Girder": true,
+          "position:3:Arch": true,
+          "position:4:Cable": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 24 characters."
+        ]
+      },
+      "prompt_tokens": 236,
+      "completion_tokens": 55,
+      "seconds": 6.838161452997156,
+      "cache_hit": false,
+      "cache_key": "4b46556c6ed09b821a231eb6a1f2a091a23914c3f3c4f385a0ba07ef6892aa15",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Bridge Maintenance Update\",\n  \"bullets\": [\n    \"Truss inspected 13 steel spans\",\n    \"Girder replaced worn bearings\",\n    \"Arch published load reports\",\n    \"Cable tightened suspension anchors\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Bridge Maintenance Update\",\n  \"bullets\": [\n    \"Truss inspected 13 steel spans\",\n    \"Girder replaced worn bearings\",\n    \"Arch published load reports\",\n    \"Cable tightened suspension anchors\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Bridge Maintenance Update\",\n  \"bullets\": [\n    \"Truss inspected 13 steel spans\",\n    \"Girder replaced worn bearings\",\n    \"Arch published load reports\",\n    \"Cable tightened suspension anchors\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9444444444444444,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Truss": true,
+          "required:Girder": true,
+          "required:Arch": true,
+          "required:Cable": true,
+          "required:13": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Truss": true,
+          "position:2:Girder": true,
+          "position:3:Arch": true,
+          "position:4:Cable": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 24 characters."
+        ]
+      },
+      "prompt_tokens": 329,
+      "completion_tokens": 55,
+      "seconds": 7.1307266270014225,
+      "cache_hit": false,
+      "cache_key": "62b67ffc8d71c55457450b255565f9bf0911426780b499e67883a52e4093f7a7",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\"title\":\"Daily Bridge Check\",\"bullets\":[\"Truss inspected 13 steel spans\",\"Girder replaced worn bearings\",\"Arch published load reports\",\"Cable tightened suspension anchors\"]}",
+      "raw_output": "{\"title\":\"Daily Bridge Check\",\"bullets\":[\"Truss inspected 13 steel spans\",\"Girder replaced worn bearings\",\"Arch published load reports\",\"Cable tightened suspension anchors\"]}",
+      "effective_answer": "{\"title\":\"Daily Bridge Check\",\"bullets\":[\"Truss inspected 13 steel spans\",\"Girder replaced worn bearings\",\"Arch published load reports\",\"Cable tightened suspension anchors\"]}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Truss": true,
+          "required:Girder": true,
+          "required:Arch": true,
+          "required:Cable": true,
+          "required:13": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Truss": true,
+          "position:2:Girder": true,
+          "position:3:Arch": true,
+          "position:4:Cable": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 422,
+      "completion_tokens": 38,
+      "seconds": 4.703187756000261,
+      "cache_hit": false,
+      "cache_key": "1628eb3ea06d118712da60b82e21d7cbccd590f8c7e09acd382158f79dd7a3cf",
+      "finish_reason": "stop"
+    }
+  ]
+}

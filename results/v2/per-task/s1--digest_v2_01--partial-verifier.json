@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_01",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Botany Desk Daily Update\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids successfully\",\n    \"Moss repaired greenhouse vents and monitored growth\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Fern": true,
+    "required:Moss": true,
+    "required:21": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 189,
+  "total_completion_tokens": 47,
+  "seconds": 7.362989085000663,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Botany Desk Daily Update\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids successfully\",\n    \"Moss repaired greenhouse vents and monitored growth\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Botany Desk Daily Update\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids successfully\",\n    \"Moss repaired greenhouse vents and monitored growth\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Botany Desk Daily Update\",\n  \"bullets\": [\n    \"Fern catalogued 21 rare orchids successfully\",\n    \"Moss repaired greenhouse vents and monitored growth\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Fern": true,
+          "required:Moss": true,
+          "required:21": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 189,
+      "completion_tokens": 47,
+      "seconds": 7.362989085000663,
+      "cache_hit": false,
+      "cache_key": "b49fe51a96057e73cd13969e3088c37236b667b4b756a36540362546ceb54656",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+model,arm,n,last_attempt_full,keep_best_full,fenced_final,fence_tolerant_full
+cheap,plain,40,0.25,0.25,0.15,0.35
+cheap,designed-prompt,40,0.225,0.225,0.0,0.225
+cheap,self-critique,40,0.25,0.25,0.15,0.35
+cheap,partial-verifier,40,0.25,0.25,0.55,0.35
+cheap,full-verifier,40,0.25,0.25,0.6,0.35
+strong,plain,40,0.675,0.675,0.0,0.675
+strong,designed-prompt,40,0.9,0.9,0.0,0.9
+strong,self-critique,40,0.675,0.675,0.0,0.675
+strong,partial-verifier,40,0.825,0.825,0.0,0.825
+strong,full-verifier,40,0.825,0.825,0.0,0.825

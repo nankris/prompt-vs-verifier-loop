@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_10",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Satellites Track Key Events\",\n  \"bullets\": [\n    \"Apogee tracked 3 weather probes successfully\",\n    \"Perigee updated orbit tables with new data\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Apogee": true,
+    "required:Perigee": true,
+    "required:3": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 189,
+  "total_completion_tokens": 46,
+  "seconds": 8.232539033000648,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Satellites Track Key Events\",\n  \"bullets\": [\n    \"Apogee tracked 3 weather probes successfully\",\n    \"Perigee updated orbit tables with new data\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Satellites Track Key Events\",\n  \"bullets\": [\n    \"Apogee tracked 3 weather probes successfully\",\n    \"Perigee updated orbit tables with new data\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Satellites Track Key Events\",\n  \"bullets\": [\n    \"Apogee tracked 3 weather probes successfully\",\n    \"Perigee updated orbit tables with new data\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Apogee": true,
+          "required:Perigee": true,
+          "required:3": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 189,
+      "completion_tokens": 46,
+      "seconds": 8.232539033000648,
+      "cache_hit": true,
+      "cache_key": "17c6089e9fe128df2f5d961d1b32d18bc7d2bfa65617a0817e6bb288027ee6fe",
+      "finish_reason": "stop"
+    }
+  ]
+}

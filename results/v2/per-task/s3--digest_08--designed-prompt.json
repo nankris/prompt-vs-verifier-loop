@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_08",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Security Updates Summary\",\n  \"bullets\": [\n    \"Fjord patched 4 parser defects\",\n    \"Glint rotated signing keys\",\n    \"Haven published dependency audit\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Fjord": true,
+    "required:4": true,
+    "required:Glint": true,
+    "required:Haven": true,
+    "forbidden:Indigo": true,
+    "forbidden:Jade": true,
+    "position:1:Fjord": true,
+    "position:2:Glint": true,
+    "position:3:Haven": true
+  },
+  "total_prompt_tokens": 399,
+  "total_completion_tokens": 47,
+  "seconds": 8.572573394998471,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Security Updates Summary\",\n  \"bullets\": [\n    \"Fjord patched 4 parser defects\",\n    \"Glint rotated signing keys\",\n    \"Haven published dependency audit\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Security Updates Summary\",\n  \"bullets\": [\n    \"Fjord patched 4 parser defects\",\n    \"Glint rotated signing keys\",\n    \"Haven published dependency audit\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Security Updates Summary\",\n  \"bullets\": [\n    \"Fjord patched 4 parser defects\",\n    \"Glint rotated signing keys\",\n    \"Haven published dependency audit\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Fjord": true,
+          "required:4": true,
+          "required:Glint": true,
+          "required:Haven": true,
+          "forbidden:Indigo": true,
+          "forbidden:Jade": true,
+          "position:1:Fjord": true,
+          "position:2:Glint": true,
+          "position:3:Haven": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 399,
+      "completion_tokens": 47,
+      "seconds": 8.572573394998471,
+      "cache_hit": false,
+      "cache_key": "e003d41b221bb16d61590a89666ccaa571b70ccdd3f94db6bd1d103d1cb6f14f",
+      "finish_reason": "stop"
+    }
+  ]
+}

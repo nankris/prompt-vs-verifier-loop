@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_26",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Dune": true,
+    "required:Oasis": true,
+    "required:Mirage": true,
+    "required:20": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Dune": true,
+    "position:2:Oasis": true,
+    "position:3:Mirage": true
+  },
+  "total_prompt_tokens": 227,
+  "total_completion_tokens": 49,
+  "seconds": 4.8354233560021385,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Desert Updates Today\",\n  \"bullets\": [\n    \"Dune measured 20 sand ridges\",\n    \"Oasis tested well depths\",\n    \"Mirage recorded heat patterns\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Dune": true,
+          "required:Oasis": true,
+          "required:Mirage": true,
+          "required:20": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Dune": true,
+          "position:2:Oasis": true,
+          "position:3:Mirage": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 227,
+      "completion_tokens": 49,
+      "seconds": 4.8354233560021385,
+      "cache_hit": false,
+      "cache_key": "522e319ae3458ecba7a4f441dd4fd0efd1b138128d3b7472adc36d9988eae511",
+      "finish_reason": "stop"
+    }
+  ]
+}

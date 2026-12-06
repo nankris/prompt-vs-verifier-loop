@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_18",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Caves Update Today\",\n  \"bullets\": [\n    \"Stalactite mapped 7 new chambers\",\n    \"Grotto measured air quality\",\n    \"Cavern installed rope anchors\",\n    \"Sinkhole published survey notes\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Stalactite": true,
+    "required:Grotto": true,
+    "required:Cavern": true,
+    "required:Sinkhole": true,
+    "required:7": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Stalactite": true,
+    "position:2:Grotto": true,
+    "position:3:Cavern": true,
+    "position:4:Sinkhole": true
+  },
+  "total_prompt_tokens": 247,
+  "total_completion_tokens": 58,
+  "seconds": 11.57481667400134,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Caves Update Today\",\n  \"bullets\": [\n    \"Stalactite mapped 7 new chambers\",\n    \"Grotto measured air quality\",\n    \"Cavern installed rope anchors\",\n    \"Sinkhole published survey notes\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Caves Update Today\",\n  \"bullets\": [\n    \"Stalactite mapped 7 new chambers\",\n    \"Grotto measured air quality\",\n    \"Cavern installed rope anchors\",\n    \"Sinkhole published survey notes\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Caves Update Today\",\n  \"bullets\": [\n    \"Stalactite mapped 7 new chambers\",\n    \"Grotto measured air quality\",\n    \"Cavern installed rope anchors\",\n    \"Sinkhole published survey notes\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Stalactite": true,
+          "required:Grotto": true,
+          "required:Cavern": true,
+          "required:Sinkhole": true,
+          "required:7": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Stalactite": true,
+          "position:2:Grotto": true,
+          "position:3:Cavern": true,
+          "position:4:Sinkhole": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 247,
+      "completion_tokens": 58,
+      "seconds": 11.57481667400134,
+      "cache_hit": true,
+      "cache_key": "2eebb9bbc259c2f40d96b1f4bce4bbd55b2c5645babc79162fe584ad296eda7c",
+      "finish_reason": "stop"
+    }
+  ]
+}

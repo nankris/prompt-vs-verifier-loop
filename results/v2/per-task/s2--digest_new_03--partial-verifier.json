@@ -1,0 +1,147 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_new_03",
+  "arm": "partial-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Folio scanned 23 maps; Ledger repaired bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Folio": true,
+    "required:Ledger": true,
+    "required:23": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 831,
+  "total_completion_tokens": 156,
+  "seconds": 23.581518707000214,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 187,
+      "completion_tokens": 52,
+      "seconds": 7.7477475500018045,
+      "cache_hit": false,
+      "cache_key": "91d3003bdd8d521b02d805b280a6d888d36da07820452fe6d7d76cd2ca7153d8",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Folio scanned 23 maps; Ledger repaired bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Folio scanned 23 maps; Ledger repaired bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Folio scanned 23 maps; Ledger repaired bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 277,
+      "completion_tokens": 52,
+      "seconds": 6.7202896069975395,
+      "cache_hit": false,
+      "cache_key": "88156e9508958f7c2fba1a0b47125c08ceca44d9bd15e452b2e83929c57d9747",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Folio scanned 23 maps; Ledger repaired bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Folio scanned 23 maps; Ledger repaired bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Folio scanned 23 maps; Ledger repaired bindings\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 367,
+      "completion_tokens": 52,
+      "seconds": 9.11348155000087,
+      "cache_hit": false,
+      "cache_key": "e95e757a238233b4d40cbf2debe715537bce4c4543396e2c6669848642065f5c",
+      "finish_reason": "stop"
+    }
+  ]
+}

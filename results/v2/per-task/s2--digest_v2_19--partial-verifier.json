@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_19",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Textile Tests and Repairs Complete\",\n  \"bullets\": [\n    \"Loom woven 26 test fabrics successfully\",\n    \"Spindle dyed wool samples with precision\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Loom": true,
+    "required:Spindle": true,
+    "required:26": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 190,
+  "total_completion_tokens": 47,
+  "seconds": 6.693017419998796,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Textile Tests and Repairs Complete\",\n  \"bullets\": [\n    \"Loom woven 26 test fabrics successfully\",\n    \"Spindle dyed wool samples with precision\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Textile Tests and Repairs Complete\",\n  \"bullets\": [\n    \"Loom woven 26 test fabrics successfully\",\n    \"Spindle dyed wool samples with precision\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Textile Tests and Repairs Complete\",\n  \"bullets\": [\n    \"Loom woven 26 test fabrics successfully\",\n    \"Spindle dyed wool samples with precision\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Loom": true,
+          "required:Spindle": true,
+          "required:26": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 190,
+      "completion_tokens": 47,
+      "seconds": 6.693017419998796,
+      "cache_hit": false,
+      "cache_key": "965cb31e3d85af336b23f60322503c6daf6b292c65ede4590cf0a87a7e3fee5e",
+      "finish_reason": "stop"
+    }
+  ]
+}

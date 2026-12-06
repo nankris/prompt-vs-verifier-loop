@@ -1,0 +1,117 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_32",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Roast": true,
+    "required:Crema": true,
+    "required:Barista": true,
+    "required:18": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Roast": true,
+    "position:2:Crema": true,
+    "position:3:Barista": true
+  },
+  "total_prompt_tokens": 545,
+  "total_completion_tokens": 51,
+  "seconds": 10.352312205000999,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Roast": true,
+          "required:Crema": true,
+          "required:Barista": true,
+          "required:18": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Roast": true,
+          "position:2:Crema": true,
+          "position:3:Barista": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 229,
+      "completion_tokens": 49,
+      "seconds": 9.250677021000229,
+      "cache_hit": true,
+      "cache_key": "bcaf268fbb67cd028c402f0adb3212eb7b6863552cd3c484a2e48cfde27cfdb5",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Coffee Desk Daily Update\",\n  \"bullets\": [\n    \"Roast cupped 18 bean samples\",\n    \"Crema tuned grinder settings\",\n    \"Barista trained new staff\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Roast": true,
+          "required:Crema": true,
+          "required:Barista": true,
+          "required:18": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Roast": true,
+          "position:2:Crema": true,
+          "position:3:Barista": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 316,
+      "completion_tokens": 2,
+      "seconds": 1.10163518400077,
+      "cache_hit": false,
+      "cache_key": "2e35535e24e85aa90798a2c7d088e4f9ed8ecb434fdc251ebc7745b815511062",
+      "finish_reason": "stop"
+    }
+  ]
+}

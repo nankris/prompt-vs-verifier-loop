@@ -1,0 +1,191 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_19",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Brief: Balsa Tests 18 Replicas\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9545454545454546,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Balsa": true,
+    "required:18": true,
+    "required:Cypress": true,
+    "required:Ebony": true,
+    "required:6": true,
+    "required:Hemlock": true,
+    "forbidden:Ironwood": true,
+    "forbidden:Kapok": true,
+    "forbidden:Larch": true,
+    "forbidden:Mahogany": true,
+    "position:1:Balsa": true,
+    "position:2:Cypress": true,
+    "position:3:Ebony": true,
+    "position:4:Hemlock": true,
+    "title_prefix": true
+  },
+  "total_prompt_tokens": 1194,
+  "total_completion_tokens": 204,
+  "seconds": 28.174156439999933,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Brief: Deletion & Labels Update\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Deletion & Labels Update\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Deletion & Labels Update\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9545454545454546,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Balsa": true,
+          "required:18": true,
+          "required:Cypress": true,
+          "required:Ebony": true,
+          "required:6": true,
+          "required:Hemlock": true,
+          "forbidden:Ironwood": true,
+          "forbidden:Kapok": true,
+          "forbidden:Larch": true,
+          "forbidden:Mahogany": true,
+          "position:1:Balsa": true,
+          "position:2:Cypress": true,
+          "position:3:Ebony": true,
+          "position:4:Hemlock": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 293,
+      "completion_tokens": 66,
+      "seconds": 8.844306077999136,
+      "cache_hit": false,
+      "cache_key": "65095f6b42dce424d0aa6faddc3bad67b70c16eba2387740fbcf90afd198f0db",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Brief: Balsa Tests 18 Replicas\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Balsa Tests 18 Replicas\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Balsa Tests 18 Replicas\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9545454545454546,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Balsa": true,
+          "required:18": true,
+          "required:Cypress": true,
+          "required:Ebony": true,
+          "required:6": true,
+          "required:Hemlock": true,
+          "forbidden:Ironwood": true,
+          "forbidden:Kapok": true,
+          "forbidden:Larch": true,
+          "forbidden:Mahogany": true,
+          "position:1:Balsa": true,
+          "position:2:Cypress": true,
+          "position:3:Ebony": true,
+          "position:4:Hemlock": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 397,
+      "completion_tokens": 69,
+      "seconds": 10.036943352999515,
+      "cache_hit": false,
+      "cache_key": "f03a1c03e6489772fbabf23d4a0f61f8f40b376f4a8b2ec636be6e64508764b0",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Brief: Balsa Tests 18 Replicas\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Balsa Tests 18 Replicas\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Balsa Tests 18 Replicas\",\n  \"bullets\": [\n    \"Balsa tested deletion across 18 replicas\",\n    \"Cypress added purpose labels to records\",\n    \"Ebony shortened retention to 6 days\",\n    \"Hemlock published audit evidence\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9545454545454546,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Balsa": true,
+          "required:18": true,
+          "required:Cypress": true,
+          "required:Ebony": true,
+          "required:6": true,
+          "required:Hemlock": true,
+          "forbidden:Ironwood": true,
+          "forbidden:Kapok": true,
+          "forbidden:Larch": true,
+          "forbidden:Mahogany": true,
+          "position:1:Balsa": true,
+          "position:2:Cypress": true,
+          "position:3:Ebony": true,
+          "position:4:Hemlock": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 504,
+      "completion_tokens": 69,
+      "seconds": 9.292907009001283,
+      "cache_hit": false,
+      "cache_key": "28d317dcf13b20c504a3cfda3976cfb20647cedb5200d20f96ed86039e796334",
+      "finish_reason": "stop"
+    }
+  ]
+}

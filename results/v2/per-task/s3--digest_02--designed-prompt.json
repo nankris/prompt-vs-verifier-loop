@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_02",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Forge and Grove updates\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove added 8 languages to documentation\",\n    \"Grove documentation now includes 8 new languages, Forge tooling gains open access\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": false,
+    "required:Forge": true,
+    "required:Grove": true,
+    "required:8": true,
+    "forbidden:Iris": true
+  },
+  "total_prompt_tokens": 324,
+  "total_completion_tokens": 57,
+  "seconds": 10.191742217000865,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Forge and Grove updates\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove added 8 languages to documentation\",\n    \"Grove documentation now includes 8 new languages, Forge tooling gains open access\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Forge and Grove updates\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove added 8 languages to documentation\",\n    \"Grove documentation now includes 8 new languages, Forge tooling gains open access\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Forge and Grove updates\",\n  \"bullets\": [\n    \"Forge released compiler under open license, Grove added 8 languages to documentation\",\n    \"Grove documentation now includes 8 new languages, Forge tooling gains open access\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Forge": true,
+          "required:Grove": true,
+          "required:8": true,
+          "forbidden:Iris": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": false,
+        "violations": []
+      },
+      "prompt_tokens": 324,
+      "completion_tokens": 57,
+      "seconds": 10.191742217000865,
+      "cache_hit": false,
+      "cache_key": "819b8cfb17cde209f936c98413b1e49e275a3b24b27455ed21a23325def7a58f",
+      "finish_reason": "stop"
+    }
+  ]
+}

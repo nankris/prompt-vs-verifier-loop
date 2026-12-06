@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_12",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Cedar": true,
+    "required:Pine": true,
+    "required:Spruce": true,
+    "required:Larch": true,
+    "required:640": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Cedar": true,
+    "position:2:Pine": true,
+    "position:3:Spruce": true,
+    "position:4:Larch": true
+  },
+  "total_prompt_tokens": 570,
+  "total_completion_tokens": 58,
+  "seconds": 8.964037656998698,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Cedar": true,
+          "required:Pine": true,
+          "required:Spruce": true,
+          "required:Larch": true,
+          "required:640": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Cedar": true,
+          "position:2:Pine": true,
+          "position:3:Spruce": true,
+          "position:4:Larch": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 238,
+      "completion_tokens": 56,
+      "seconds": 7.775649537998106,
+      "cache_hit": false,
+      "cache_key": "6462234bb53dde95daf2bb656b6d4cde4f75e9adf53cff84e74afd054ee26c8b",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Cedar": true,
+          "required:Pine": true,
+          "required:Spruce": true,
+          "required:Larch": true,
+          "required:640": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Cedar": true,
+          "position:2:Pine": true,
+          "position:3:Spruce": true,
+          "position:4:Larch": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 332,
+      "completion_tokens": 2,
+      "seconds": 1.1883881190005923,
+      "cache_hit": false,
+      "cache_key": "0b4e841e313ad6cc28ec230b5eb093b02476f9835f1623559ea61ad94f2eab0a",
+      "finish_reason": "stop"
+    }
+  ]
+}

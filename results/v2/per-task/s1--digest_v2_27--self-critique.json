@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_27",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Daily Shipping Update\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Cargo": true,
+    "required:Ballast": true,
+    "required:Hull": true,
+    "required:Keel": true,
+    "required:37": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Cargo": true,
+    "position:2:Ballast": true,
+    "position:3:Hull": true,
+    "position:4:Keel": true
+  },
+  "total_prompt_tokens": 562,
+  "total_completion_tokens": 56,
+  "seconds": 9.249300490002497,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Daily Shipping Update\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Daily Shipping Update\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Daily Shipping Update\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Cargo": true,
+          "required:Ballast": true,
+          "required:Hull": true,
+          "required:Keel": true,
+          "required:37": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Cargo": true,
+          "position:2:Ballast": true,
+          "position:3:Hull": true,
+          "position:4:Keel": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 235,
+      "completion_tokens": 54,
+      "seconds": 8.520314407000114,
+      "cache_hit": false,
+      "cache_key": "4b61b8dd74266ad4a682e9b47fb83f478aa6b7515ec9ab1b1b5e533152bc5fcf",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Daily Shipping Update\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Cargo": true,
+          "required:Ballast": true,
+          "required:Hull": true,
+          "required:Keel": true,
+          "required:37": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Cargo": true,
+          "position:2:Ballast": true,
+          "position:3:Hull": true,
+          "position:4:Keel": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 327,
+      "completion_tokens": 2,
+      "seconds": 0.7289860830023827,
+      "cache_hit": false,
+      "cache_key": "da29c4f4b2bd3c966beb49e05b2eb72757f09f1b367c22420d293e810bafd6c7",
+      "finish_reason": "stop"
+    }
+  ]
+}

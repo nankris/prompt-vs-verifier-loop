@@ -1,0 +1,187 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_18",
+  "arm": "partial-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9523809523809523,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Olive": true,
+    "required:15": true,
+    "required:Poplar": true,
+    "required:Redwood": true,
+    "required:Sequoia": true,
+    "required:32": true,
+    "forbidden:Teak": true,
+    "forbidden:Walnut": true,
+    "forbidden:Ash": true,
+    "position:1:Olive": true,
+    "position:2:Poplar": true,
+    "position:3:Redwood": true,
+    "position:4:Sequoia": true,
+    "title_prefix": true
+  },
+  "total_prompt_tokens": 1188,
+  "total_completion_tokens": 198,
+  "seconds": 28.738358757997048,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9523809523809523,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Olive": true,
+          "required:15": true,
+          "required:Poplar": true,
+          "required:Redwood": true,
+          "required:Sequoia": true,
+          "required:32": true,
+          "forbidden:Teak": true,
+          "forbidden:Walnut": true,
+          "forbidden:Ash": true,
+          "position:1:Olive": true,
+          "position:2:Poplar": true,
+          "position:3:Redwood": true,
+          "position:4:Sequoia": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 292,
+      "completion_tokens": 66,
+      "seconds": 9.949130828998022,
+      "cache_hit": false,
+      "cache_key": "8407cb52b6b7f134f0e9acfa1f9bdec298c91a3ee87819b416665dbb52c53b90",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9523809523809523,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Olive": true,
+          "required:15": true,
+          "required:Poplar": true,
+          "required:Redwood": true,
+          "required:Sequoia": true,
+          "required:32": true,
+          "forbidden:Teak": true,
+          "forbidden:Walnut": true,
+          "forbidden:Ash": true,
+          "position:1:Olive": true,
+          "position:2:Poplar": true,
+          "position:3:Redwood": true,
+          "position:4:Sequoia": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 396,
+      "completion_tokens": 66,
+      "seconds": 9.883831372000714,
+      "cache_hit": false,
+      "cache_key": "9f2d9954b1e1915db3758ea588c89d58a07d6d34eda0baf26d0f6ff8c254e198",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Tooling Updates Summary\",\n  \"bullets\": [\n    \"Olive limits agents to 15 calls\",\n    \"Poplar added human review checkpoint\",\n    \"Redwood logged failed tool invocations\",\n    \"Sequoia tested 32 recovery scenarios\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9523809523809523,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Olive": true,
+          "required:15": true,
+          "required:Poplar": true,
+          "required:Redwood": true,
+          "required:Sequoia": true,
+          "required:32": true,
+          "forbidden:Teak": true,
+          "forbidden:Walnut": true,
+          "forbidden:Ash": true,
+          "position:1:Olive": true,
+          "position:2:Poplar": true,
+          "position:3:Redwood": true,
+          "position:4:Sequoia": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 500,
+      "completion_tokens": 66,
+      "seconds": 8.905396556998312,
+      "cache_hit": false,
+      "cache_key": "91f385c6fde2db706acf4da07dd463f9284652fdd094b2bd39237699394f482d",
+      "finish_reason": "stop"
+    }
+  ]
+}

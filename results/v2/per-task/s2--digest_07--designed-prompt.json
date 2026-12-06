@@ -1,0 +1,79 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_07",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Atlas": true,
+    "required:9": true,
+    "required:Beacon": true,
+    "required:Cedar": true,
+    "forbidden:Delta": true,
+    "forbidden:30": true,
+    "forbidden:Elm": true,
+    "position:1:Atlas": true,
+    "position:2:Beacon": true,
+    "position:3:Cedar": true
+  },
+  "total_prompt_tokens": 399,
+  "total_completion_tokens": 53,
+  "seconds": 8.08930250299818,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"New AI Tools Roll Out\",\n  \"bullets\": [\n    \"Atlas launched tutor pilot in 9 classrooms\",\n    \"Beacon released teacher controls for hints\",\n    \"Cedar published an evaluation rubric\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Atlas": true,
+          "required:9": true,
+          "required:Beacon": true,
+          "required:Cedar": true,
+          "forbidden:Delta": true,
+          "forbidden:30": true,
+          "forbidden:Elm": true,
+          "position:1:Atlas": true,
+          "position:2:Beacon": true,
+          "position:3:Cedar": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 399,
+      "completion_tokens": 53,
+      "seconds": 8.08930250299818,
+      "cache_hit": false,
+      "cache_key": "8c6e4b605c5147d866b8a82b7e311eb9a29aa683e7d41c1899f680a542912eec",
+      "finish_reason": "stop"
+    }
+  ]
+}

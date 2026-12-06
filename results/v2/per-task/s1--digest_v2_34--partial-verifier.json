@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_34",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Fishery Updates: Stocking and Counts\",\n  \"bullets\": [\n    \"Trout stocked in 4 mountain lakes\",\n    \"Salmon counted ladder passes\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Trout": true,
+    "required:Salmon": true,
+    "required:4": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 183,
+  "total_completion_tokens": 44,
+  "seconds": 5.288759334001952,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Fishery Updates: Stocking and Counts\",\n  \"bullets\": [\n    \"Trout stocked in 4 mountain lakes\",\n    \"Salmon counted ladder passes\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Fishery Updates: Stocking and Counts\",\n  \"bullets\": [\n    \"Trout stocked in 4 mountain lakes\",\n    \"Salmon counted ladder passes\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Fishery Updates: Stocking and Counts\",\n  \"bullets\": [\n    \"Trout stocked in 4 mountain lakes\",\n    \"Salmon counted ladder passes\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Trout": true,
+          "required:Salmon": true,
+          "required:4": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 183,
+      "completion_tokens": 44,
+      "seconds": 5.288759334001952,
+      "cache_hit": false,
+      "cache_key": "ae2feaa4f7131bdd5eefbccae5886f63dee3bd4a675fbbb8e7d46254fcf91fb4",
+      "finish_reason": "stop"
+    }
+  ]
+}

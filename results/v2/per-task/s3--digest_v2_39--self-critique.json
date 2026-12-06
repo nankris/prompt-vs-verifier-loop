@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_39",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Zoo Animals Active Today\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Lemur": true,
+    "required:Tapir": true,
+    "required:Okapi": true,
+    "required:Gibbon": true,
+    "required:9": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Lemur": true,
+    "position:2:Tapir": true,
+    "position:3:Okapi": true,
+    "position:4:Gibbon": true
+  },
+  "total_prompt_tokens": 578,
+  "total_completion_tokens": 60,
+  "seconds": 4.860436123999534,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Zoo Animals Active Today\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Zoo Animals Active Today\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Zoo Animals Active Today\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Lemur": true,
+          "required:Tapir": true,
+          "required:Okapi": true,
+          "required:Gibbon": true,
+          "required:9": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Lemur": true,
+          "position:2:Tapir": true,
+          "position:3:Okapi": true,
+          "position:4:Gibbon": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 241,
+      "completion_tokens": 58,
+      "seconds": 4.326531217000593,
+      "cache_hit": false,
+      "cache_key": "1a0b868c17c2df9fc2bd0b78da0481d3e4e38690e552276ed3f0736977475bd0",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Zoo Animals Active Today\",\n  \"bullets\": [\n    \"Lemur weighed 9 newborn animals\",\n    \"Tapir cleaned feeding troughs\",\n    \"Okapi recorded sleep patterns\",\n    \"Gibbon published visitor guides\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Lemur": true,
+          "required:Tapir": true,
+          "required:Okapi": true,
+          "required:Gibbon": true,
+          "required:9": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Lemur": true,
+          "position:2:Tapir": true,
+          "position:3:Okapi": true,
+          "position:4:Gibbon": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 337,
+      "completion_tokens": 2,
+      "seconds": 0.5339049069989414,
+      "cache_hit": false,
+      "cache_key": "07b9ac817ae037933478a56849ee50c149df2c8a284fe77909bba8019fa68b7a",
+      "finish_reason": "stop"
+    }
+  ]
+}

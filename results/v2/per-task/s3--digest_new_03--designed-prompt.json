@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_new_03",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Folio": true,
+    "required:Ledger": true,
+    "required:23": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 302,
+  "total_completion_tokens": 52,
+  "seconds": 7.657670071999746,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Archives Update: Maps, Bindings, Histories\",\n  \"bullets\": [\n    \"Folio scanned 23 historic maps with precision\",\n    \"Ledger repaired damaged bindings and preserved records\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Folio": true,
+          "required:Ledger": true,
+          "required:23": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": false,
+        "violations": []
+      },
+      "prompt_tokens": 302,
+      "completion_tokens": 52,
+      "seconds": 7.657670071999746,
+      "cache_hit": false,
+      "cache_key": "65211e8b7a83979bb22ef587b0a95c7a81c7e2129445fa1d9d967045781a5084",
+      "finish_reason": "stop"
+    }
+  ]
+}

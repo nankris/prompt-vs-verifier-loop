@@ -1,0 +1,10 @@
+model,arm,attempt,n,cumulative_full_pass,current_full_pass
+strong,self-critique,1,1,0.0,0.0
+strong,self-critique,2,1,0.0,0.0
+strong,self-critique,3,1,0.0,0.0
+strong,partial-verifier,1,1,0.0,0.0
+strong,partial-verifier,2,1,0.0,0.0
+strong,partial-verifier,3,1,0.0,0.0
+strong,full-verifier,1,1,0.0,0.0
+strong,full-verifier,2,1,0.0,0.0
+strong,full-verifier,3,1,0.0,0.0

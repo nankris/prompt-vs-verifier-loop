@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_23",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Gardens Update Today\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds\",\n    \"Mulch tested compost blends\",\n    \"Hedge trimmed maze paths\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Trellis": true,
+    "required:Mulch": true,
+    "required:Hedge": true,
+    "required:10": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Trellis": true,
+    "position:2:Mulch": true,
+    "position:3:Hedge": true
+  },
+  "total_prompt_tokens": 381,
+  "total_completion_tokens": 50,
+  "seconds": 9.574285287999373,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Gardens Update Today\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds\",\n    \"Mulch tested compost blends\",\n    \"Hedge trimmed maze paths\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Gardens Update Today\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds\",\n    \"Mulch tested compost blends\",\n    \"Hedge trimmed maze paths\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Gardens Update Today\",\n  \"bullets\": [\n    \"Trellis built 10 raised beds\",\n    \"Mulch tested compost blends\",\n    \"Hedge trimmed maze paths\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Trellis": true,
+          "required:Mulch": true,
+          "required:Hedge": true,
+          "required:10": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Trellis": true,
+          "position:2:Mulch": true,
+          "position:3:Hedge": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 381,
+      "completion_tokens": 50,
+      "seconds": 9.574285287999373,
+      "cache_hit": false,
+      "cache_key": "74eb47d604f11c90f0aa3f28c50825d2a665021ad54ee42c7bd2ef8df3435aa7",
+      "finish_reason": "stop"
+    }
+  ]
+}

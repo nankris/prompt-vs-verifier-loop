@@ -1,0 +1,102 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_new_05",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for hands-on learning\",\n    \"Page extended weekend hours to serve more patrons\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Shelf": true,
+    "required:Page": true,
+    "required:80": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 454,
+  "total_completion_tokens": 50,
+  "seconds": 8.59598208400348,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for hands-on learning\",\n    \"Page extended weekend hours to serve more patrons\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for hands-on learning\",\n    \"Page extended weekend hours to serve more patrons\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for hands-on learning\",\n    \"Page extended weekend hours to serve more patrons\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Shelf": true,
+          "required:Page": true,
+          "required:80": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 184,
+      "completion_tokens": 48,
+      "seconds": 7.839481033002812,
+      "cache_hit": false,
+      "cache_key": "807a1e2c01f5d902decdc3adbc62b5a8528fad25bf7d16010590a1bad54e31a8",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Library Updates This Week\",\n  \"bullets\": [\n    \"Shelf loaned 80 science kits for hands-on learning\",\n    \"Page extended weekend hours to serve more patrons\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Shelf": true,
+          "required:Page": true,
+          "required:80": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 270,
+      "completion_tokens": 2,
+      "seconds": 0.7565010510006687,
+      "cache_hit": false,
+      "cache_key": "71167f892d90dc6ab569edc9d9e4ae13544ecbb6193603347b2e8caaac5434e3",
+      "finish_reason": "stop"
+    }
+  ]
+}

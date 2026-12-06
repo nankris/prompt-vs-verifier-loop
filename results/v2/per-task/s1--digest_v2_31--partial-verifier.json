@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_31",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Rink Updates: Zamboni, Skate, 22\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Zamboni": true,
+    "required:Skate": true,
+    "required:22": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 193,
+  "total_completion_tokens": 54,
+  "seconds": 8.077218728001753,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Rink Updates: Zamboni, Skate, 22\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Rink Updates: Zamboni, Skate, 22\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Rink Updates: Zamboni, Skate, 22\",\n  \"bullets\": [\n    \"Zamboni resurfaced 22 practice rinks\",\n    \"Skate sharpened rental blades\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Zamboni": true,
+          "required:Skate": true,
+          "required:22": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 193,
+      "completion_tokens": 54,
+      "seconds": 8.077218728001753,
+      "cache_hit": false,
+      "cache_key": "d9ba9abf854eb827e06fc57298c8101932ff03fd96d3229ac659f45846e40786",
+      "finish_reason": "stop"
+    }
+  ]
+}

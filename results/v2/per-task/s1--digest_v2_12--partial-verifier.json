@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_12",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Cedar": true,
+    "required:Pine": true,
+    "required:Spruce": true,
+    "required:Larch": true,
+    "required:640": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Cedar": true,
+    "position:2:Pine": true,
+    "position:3:Spruce": true,
+    "position:4:Larch": true
+  },
+  "total_prompt_tokens": 238,
+  "total_completion_tokens": 56,
+  "seconds": 7.432337795999047,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Forest Updates Today\",\n  \"bullets\": [\n    \"Cedar planted 640 saplings\",\n    \"Pine surveyed fire breaks\",\n    \"Spruce published canopy maps\",\n    \"Larch repaired trail markers\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Cedar": true,
+          "required:Pine": true,
+          "required:Spruce": true,
+          "required:Larch": true,
+          "required:640": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Cedar": true,
+          "position:2:Pine": true,
+          "position:3:Spruce": true,
+          "position:4:Larch": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 238,
+      "completion_tokens": 56,
+      "seconds": 7.432337795999047,
+      "cache_hit": false,
+      "cache_key": "e5be9db6de92c729e4d67fb41dbf98037e30877ea69ebd3fcbeeada0d2a6776a",
+      "finish_reason": "stop"
+    }
+  ]
+}

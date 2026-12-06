@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_28",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Shaft and Ore Updates\",\n  \"bullets\": [\n    \"Shaft surveyed 11 tunnel sections for stability\",\n    \"Ore assayed samples to assess mineral content\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Shaft": true,
+    "required:Ore": true,
+    "required:11": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 299,
+  "total_completion_tokens": 47,
+  "seconds": 7.537331386000005,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Shaft and Ore Updates\",\n  \"bullets\": [\n    \"Shaft surveyed 11 tunnel sections for stability\",\n    \"Ore assayed samples to assess mineral content\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Shaft and Ore Updates\",\n  \"bullets\": [\n    \"Shaft surveyed 11 tunnel sections for stability\",\n    \"Ore assayed samples to assess mineral content\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Shaft and Ore Updates\",\n  \"bullets\": [\n    \"Shaft surveyed 11 tunnel sections for stability\",\n    \"Ore assayed samples to assess mineral content\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Shaft": true,
+          "required:Ore": true,
+          "required:11": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 299,
+      "completion_tokens": 47,
+      "seconds": 7.537331386000005,
+      "cache_hit": false,
+      "cache_key": "64db83ee96dbe48426f17e1bb16da7ee428d194744ab38ce690294c8953916ae",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_20",
+  "arm": "partial-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Brief: Multimodal daily update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9545454545454546,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Palm": true,
+    "required:64": true,
+    "required:Rowan": true,
+    "required:Sycamore": true,
+    "required:9": true,
+    "required:Tupelo": true,
+    "forbidden:Wenge": true,
+    "forbidden:Yulan": true,
+    "forbidden:Zelkova": true,
+    "forbidden:Aspen": true,
+    "position:1:Palm": true,
+    "position:2:Rowan": true,
+    "position:3:Sycamore": true,
+    "position:4:Tupelo": true,
+    "title_prefix": true
+  },
+  "total_prompt_tokens": 1236,
+  "total_completion_tokens": 202,
+  "seconds": 31.99591887800125,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Brief: Daily multimodal update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Daily multimodal update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Daily multimodal update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9545454545454546,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Palm": true,
+          "required:64": true,
+          "required:Rowan": true,
+          "required:Sycamore": true,
+          "required:9": true,
+          "required:Tupelo": true,
+          "forbidden:Wenge": true,
+          "forbidden:Yulan": true,
+          "forbidden:Zelkova": true,
+          "forbidden:Aspen": true,
+          "position:1:Palm": true,
+          "position:2:Rowan": true,
+          "position:3:Sycamore": true,
+          "position:4:Tupelo": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 307,
+      "completion_tokens": 67,
+      "seconds": 9.059049026000139,
+      "cache_hit": false,
+      "cache_key": "ca91e35c3236c456c7d5e5c1fd14c718477662f8eed116d1bc566722fe8a7ef4",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Brief: Daily multimodal update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Daily multimodal update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Daily multimodal update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9545454545454546,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Palm": true,
+          "required:64": true,
+          "required:Rowan": true,
+          "required:Sycamore": true,
+          "required:9": true,
+          "required:Tupelo": true,
+          "forbidden:Wenge": true,
+          "forbidden:Yulan": true,
+          "forbidden:Zelkova": true,
+          "forbidden:Aspen": true,
+          "position:1:Palm": true,
+          "position:2:Rowan": true,
+          "position:3:Sycamore": true,
+          "position:4:Tupelo": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 412,
+      "completion_tokens": 67,
+      "seconds": 10.426272043998324,
+      "cache_hit": false,
+      "cache_key": "ae4d9efdf0ff7d4b8d33c4abc203c26989d2ddfde3c2d8d403182cb5fa65c768",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Brief: Multimodal daily update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Multimodal daily update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Multimodal daily update\",\n  \"bullets\": [\n    \"Palm evaluated 64 paired clips\",\n    \"Rowan published modality ablations\",\n    \"Sycamore found 9 mislabeled clips\",\n    \"Tupelo corrected dataset manifest\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9545454545454546,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Palm": true,
+          "required:64": true,
+          "required:Rowan": true,
+          "required:Sycamore": true,
+          "required:9": true,
+          "required:Tupelo": true,
+          "forbidden:Wenge": true,
+          "forbidden:Yulan": true,
+          "forbidden:Zelkova": true,
+          "forbidden:Aspen": true,
+          "position:1:Palm": true,
+          "position:2:Rowan": true,
+          "position:3:Sycamore": true,
+          "position:4:Tupelo": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 517,
+      "completion_tokens": 68,
+      "seconds": 12.510597808002785,
+      "cache_hit": false,
+      "cache_key": "3a0e1ad8f88750a710d0e26a9b22ee23e5da4100e454423e02a46ed2bc3e6b96",
+      "finish_reason": "stop"
+    }
+  ]
+}

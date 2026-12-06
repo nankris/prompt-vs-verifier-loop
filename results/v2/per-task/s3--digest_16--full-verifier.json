@@ -1,0 +1,187 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_16",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Brief: Yucca, Zinnia, Acorn, Bay\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9523809523809523,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Yucca": true,
+    "required:7": true,
+    "required:Zinnia": true,
+    "required:Acorn": true,
+    "required:4": true,
+    "required:Bay": true,
+    "forbidden:Clover": true,
+    "forbidden:Dogwood": true,
+    "forbidden:Elder": true,
+    "position:1:Yucca": true,
+    "position:2:Zinnia": true,
+    "position:3:Acorn": true,
+    "position:4:Bay": true,
+    "title_prefix": true
+  },
+  "total_prompt_tokens": 1158,
+  "total_completion_tokens": 201,
+  "seconds": 27.86053924000589,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Brief: System Updates Summary\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: System Updates Summary\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: System Updates Summary\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9523809523809523,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Yucca": true,
+          "required:7": true,
+          "required:Zinnia": true,
+          "required:Acorn": true,
+          "required:4": true,
+          "required:Bay": true,
+          "forbidden:Clover": true,
+          "forbidden:Dogwood": true,
+          "forbidden:Elder": true,
+          "position:1:Yucca": true,
+          "position:2:Zinnia": true,
+          "position:3:Acorn": true,
+          "position:4:Bay": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 284,
+      "completion_tokens": 64,
+      "seconds": 7.457667328002572,
+      "cache_hit": false,
+      "cache_key": "f4dd521dd3c79a8bb697de8fa3f3881ed5c0c9582d68dbf10770fef0ff4cb631",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Brief: System Updates Summary\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: System Updates Summary\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: System Updates Summary\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9523809523809523,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Yucca": true,
+          "required:7": true,
+          "required:Zinnia": true,
+          "required:Acorn": true,
+          "required:4": true,
+          "required:Bay": true,
+          "forbidden:Clover": true,
+          "forbidden:Dogwood": true,
+          "forbidden:Elder": true,
+          "position:1:Yucca": true,
+          "position:2:Zinnia": true,
+          "position:3:Acorn": true,
+          "position:4:Bay": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 386,
+      "completion_tokens": 64,
+      "seconds": 9.092048867001722,
+      "cache_hit": false,
+      "cache_key": "8d3294ac514102c00ff55894a08979ba1671e5235942bd23d93d8cfd9e70ea89",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Brief: Yucca, Zinnia, Acorn, Bay\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Yucca, Zinnia, Acorn, Bay\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Yucca, Zinnia, Acorn, Bay\",\n  \"bullets\": [\n    \"Yucca validated 7 restore drills\",\n    \"Zinnia fixed transaction replay ordering\",\n    \"Acorn reduced replica lag to 4 seconds\",\n    \"Bay added checksums to snapshots\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9523809523809523,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Yucca": true,
+          "required:7": true,
+          "required:Zinnia": true,
+          "required:Acorn": true,
+          "required:4": true,
+          "required:Bay": true,
+          "forbidden:Clover": true,
+          "forbidden:Dogwood": true,
+          "forbidden:Elder": true,
+          "position:1:Yucca": true,
+          "position:2:Zinnia": true,
+          "position:3:Acorn": true,
+          "position:4:Bay": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 28 characters."
+        ]
+      },
+      "prompt_tokens": 488,
+      "completion_tokens": 73,
+      "seconds": 11.310823045001598,
+      "cache_hit": false,
+      "cache_key": "26f0937ecf1975f101fd7ef33a18f2d576b0e52fa36703eb7c51d384a0f782b6",
+      "finish_reason": "stop"
+    }
+  ]
+}

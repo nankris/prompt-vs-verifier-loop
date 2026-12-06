@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_new_16",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Daily Cartography Update\",\n  \"bullets\": [\n    \"Atlas mapped 27 mountain trails\",\n    \"Contour corrected elevation markers\",\n    \"Meridian published boundary updates\",\n    \"Compass verified coordinate conversions\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Atlas": true,
+    "required:Contour": true,
+    "required:Meridian": true,
+    "required:Compass": true,
+    "required:27": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Atlas": true,
+    "position:2:Contour": true,
+    "position:3:Meridian": true,
+    "position:4:Compass": true
+  },
+  "total_prompt_tokens": 236,
+  "total_completion_tokens": 55,
+  "seconds": 7.589192425002693,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Daily Cartography Update\",\n  \"bullets\": [\n    \"Atlas mapped 27 mountain trails\",\n    \"Contour corrected elevation markers\",\n    \"Meridian published boundary updates\",\n    \"Compass verified coordinate conversions\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Daily Cartography Update\",\n  \"bullets\": [\n    \"Atlas mapped 27 mountain trails\",\n    \"Contour corrected elevation markers\",\n    \"Meridian published boundary updates\",\n    \"Compass verified coordinate conversions\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Daily Cartography Update\",\n  \"bullets\": [\n    \"Atlas mapped 27 mountain trails\",\n    \"Contour corrected elevation markers\",\n    \"Meridian published boundary updates\",\n    \"Compass verified coordinate conversions\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Atlas": true,
+          "required:Contour": true,
+          "required:Meridian": true,
+          "required:Compass": true,
+          "required:27": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Atlas": true,
+          "position:2:Contour": true,
+          "position:3:Meridian": true,
+          "position:4:Compass": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 236,
+      "completion_tokens": 55,
+      "seconds": 7.589192425002693,
+      "cache_hit": true,
+      "cache_key": "61b391ebd0c6f2ac708a63af407d78dab0967a9b9f530510a5205eec6067b3a5",
+      "finish_reason": "stop"
+    }
+  ]
+}

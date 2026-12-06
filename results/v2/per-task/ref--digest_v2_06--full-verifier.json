@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_06",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Serif": true,
+    "required:Kerning": true,
+    "required:Glyph": true,
+    "required:Ligature": true,
+    "required:15": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Serif": true,
+    "position:2:Kerning": true,
+    "position:3:Glyph": true,
+    "position:4:Ligature": true
+  },
+  "total_prompt_tokens": 237,
+  "total_completion_tokens": 56,
+  "seconds": 9.775897067998812,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Serif": true,
+          "required:Kerning": true,
+          "required:Glyph": true,
+          "required:Ligature": true,
+          "required:15": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Serif": true,
+          "position:2:Kerning": true,
+          "position:3:Glyph": true,
+          "position:4:Ligature": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 237,
+      "completion_tokens": 56,
+      "seconds": 9.775897067998812,
+      "cache_hit": true,
+      "cache_key": "ff7f9e778a936e70d4e17f68f81824fdcede651cf0a9f0e628340efbc2f524be",
+      "finish_reason": "stop"
+    }
+  ]
+}

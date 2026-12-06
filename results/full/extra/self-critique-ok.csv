@@ -1,0 +1,3 @@
+model,n,tasks_where_model_said_OK,said_OK_but_failed_contract,said_OK_and_passed
+cheap,40,23,19,4
+strong,40,40,13,27

@@ -1,0 +1,5 @@
+model,arm,n,wins,losses,difference,mcnemar_exact_p
+cheap,designed-prompt,2,0,0,0.0,1.0
+cheap,self-critique,2,0,0,0.0,1.0
+cheap,partial-verifier,2,0,0,0.0,1.0
+cheap,full-verifier,2,0,0,0.0,1.0

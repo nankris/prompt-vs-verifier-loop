@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_37",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Tunnel Progress Update\",\n  \"bullets\": [\n    \"Bore drilled 140 meters successfully\",\n    \"Liner sealed wall joints effectively\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Bore": true,
+    "required:Liner": true,
+    "required:140": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 303,
+  "total_completion_tokens": 42,
+  "seconds": 7.147331640997436,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Tunnel Progress Update\",\n  \"bullets\": [\n    \"Bore drilled 140 meters successfully\",\n    \"Liner sealed wall joints effectively\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Tunnel Progress Update\",\n  \"bullets\": [\n    \"Bore drilled 140 meters successfully\",\n    \"Liner sealed wall joints effectively\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Tunnel Progress Update\",\n  \"bullets\": [\n    \"Bore drilled 140 meters successfully\",\n    \"Liner sealed wall joints effectively\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Bore": true,
+          "required:Liner": true,
+          "required:140": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 303,
+      "completion_tokens": 42,
+      "seconds": 7.147331640997436,
+      "cache_hit": false,
+      "cache_key": "f679499936aba78098857b8e4dca72ccd8234b8fe5773fb71c82fbfe34cca734",
+      "finish_reason": "stop"
+    }
+  ]
+}

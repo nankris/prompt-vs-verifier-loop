@@ -1,0 +1,102 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_16",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for safety\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Falcon": true,
+    "required:Marten": true,
+    "required:33": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 466,
+  "total_completion_tokens": 48,
+  "seconds": 7.772953702002269,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for safety\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for safety\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for safety\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Falcon": true,
+          "required:Marten": true,
+          "required:33": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 191,
+      "completion_tokens": 46,
+      "seconds": 6.584413405002124,
+      "cache_hit": false,
+      "cache_key": "5bfbbce833fc292a6bf1cb8f1363336d4a9e2e77c9dd493428fcc811a84fb899",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for safety\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Falcon": true,
+          "required:Marten": true,
+          "required:33": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 275,
+      "completion_tokens": 2,
+      "seconds": 1.188540297000145,
+      "cache_hit": false,
+      "cache_key": "d1f2eabf9170cfd50aa0b13844b3f1e0f8f48a7d96aa6218e5add8c526e6f5da",
+      "finish_reason": "stop"
+    }
+  ]
+}

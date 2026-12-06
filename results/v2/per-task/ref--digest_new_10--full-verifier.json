@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_new_10",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Accessibility Updates Today\",\n  \"bullets\": [\n    \"Braille translated 18 station maps\",\n    \"Caption improved lecture transcripts\",\n    \"Tactile installed raised markers\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Braille": true,
+    "required:Caption": true,
+    "required:Tactile": true,
+    "required:18": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Braille": true,
+    "position:2:Caption": true,
+    "position:3:Tactile": true
+  },
+  "total_prompt_tokens": 230,
+  "total_completion_tokens": 47,
+  "seconds": 5.635816790992976,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Accessibility Updates Today\",\n  \"bullets\": [\n    \"Braille translated 18 station maps\",\n    \"Caption improved lecture transcripts\",\n    \"Tactile installed raised markers\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Accessibility Updates Today\",\n  \"bullets\": [\n    \"Braille translated 18 station maps\",\n    \"Caption improved lecture transcripts\",\n    \"Tactile installed raised markers\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Accessibility Updates Today\",\n  \"bullets\": [\n    \"Braille translated 18 station maps\",\n    \"Caption improved lecture transcripts\",\n    \"Tactile installed raised markers\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Braille": true,
+          "required:Caption": true,
+          "required:Tactile": true,
+          "required:18": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Braille": true,
+          "position:2:Caption": true,
+          "position:3:Tactile": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 230,
+      "completion_tokens": 47,
+      "seconds": 5.635816790992976,
+      "cache_hit": true,
+      "cache_key": "05acdc6425c5a73353097fdecbfd552db6e9eae55d8657bbba6c0cd9f7440bcf",
+      "finish_reason": "stop"
+    }
+  ]
+}

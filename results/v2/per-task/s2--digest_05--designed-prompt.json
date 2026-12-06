@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_05",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts for Rill's 5-microphone setup\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": false,
+    "required:Rill": true,
+    "required:5": true,
+    "required:Sable": true,
+    "forbidden:Umber": true
+  },
+  "total_prompt_tokens": 327,
+  "total_completion_tokens": 58,
+  "seconds": 9.739138791999721,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts for Rill's 5-microphone setup\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts for Rill's 5-microphone setup\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Research Updates Today\",\n  \"bullets\": [\n    \"Rill replicated audio study using 5 microphones and Sable's scripts\",\n    \"Sable shared reproducibility scripts for Rill's 5-microphone setup\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Rill": true,
+          "required:5": true,
+          "required:Sable": true,
+          "forbidden:Umber": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": false,
+        "violations": []
+      },
+      "prompt_tokens": 327,
+      "completion_tokens": 58,
+      "seconds": 9.739138791999721,
+      "cache_hit": false,
+      "cache_key": "ab1573ad41a7f76a2f5b4e54aa0fe9f8256bb0890d3749d7b19f7319292511dd",
+      "finish_reason": "stop"
+    }
+  ]
+}

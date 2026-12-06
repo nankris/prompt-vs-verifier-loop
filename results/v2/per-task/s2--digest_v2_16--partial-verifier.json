@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_16",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for protection\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Falcon": true,
+    "required:Marten": true,
+    "required:33": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 191,
+  "total_completion_tokens": 46,
+  "seconds": 5.963982094999665,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for protection\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for protection\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Wildlife Updates Today\",\n  \"bullets\": [\n    \"Falcon banded 33 young birds in the field\",\n    \"Marten cleared nesting boxes for protection\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Falcon": true,
+          "required:Marten": true,
+          "required:33": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 191,
+      "completion_tokens": 46,
+      "seconds": 5.963982094999665,
+      "cache_hit": false,
+      "cache_key": "c62ea423da0b858e1bc3d0192f8f93ed67f4e5d8f57ad209702fc0f04ef090ed",
+      "finish_reason": "stop"
+    }
+  ]
+}

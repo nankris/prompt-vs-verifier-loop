@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_06",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Serif": true,
+    "required:Kerning": true,
+    "required:Glyph": true,
+    "required:Ligature": true,
+    "required:15": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Serif": true,
+    "position:2:Kerning": true,
+    "position:3:Glyph": true,
+    "position:4:Ligature": true
+  },
+  "total_prompt_tokens": 568,
+  "total_completion_tokens": 58,
+  "seconds": 9.264621849000832,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Serif": true,
+          "required:Kerning": true,
+          "required:Glyph": true,
+          "required:Ligature": true,
+          "required:15": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Serif": true,
+          "position:2:Kerning": true,
+          "position:3:Glyph": true,
+          "position:4:Ligature": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 237,
+      "completion_tokens": 56,
+      "seconds": 8.520551962999889,
+      "cache_hit": false,
+      "cache_key": "edd7e444ef004cb88809987c12ee8104b8a196299ba041aa3b7f730ba07e368d",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Typography Updates Today\",\n  \"bullets\": [\n    \"Serif designed 15 display fonts\",\n    \"Kerning fixed spacing tables\",\n    \"Glyph published accent sets\",\n    \"Ligature tested ebook layouts\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Serif": true,
+          "required:Kerning": true,
+          "required:Glyph": true,
+          "required:Ligature": true,
+          "required:15": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Serif": true,
+          "position:2:Kerning": true,
+          "position:3:Glyph": true,
+          "position:4:Ligature": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 331,
+      "completion_tokens": 2,
+      "seconds": 0.7440698860009434,
+      "cache_hit": false,
+      "cache_key": "f64fa5ec1ecd4f1b70936d8b559a3b34570f6221b348005009088c05845f7131",
+      "finish_reason": "stop"
+    }
+  ]
+}

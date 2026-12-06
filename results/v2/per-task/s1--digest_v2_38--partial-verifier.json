@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_v2_38",
+  "arm": "partial-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Wind Farm Operations Update\",\n  \"bullets\": [\n    \"Rotor serviced 25 turbine blades\",\n    \"Nacelle replaced gear oil successfully\",\n    \"Tower published output logs\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rotor": true,
+    "required:Nacelle": true,
+    "required:Tower": true,
+    "required:25": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Rotor": true,
+    "position:2:Nacelle": true,
+    "position:3:Tower": true
+  },
+  "total_prompt_tokens": 229,
+  "total_completion_tokens": 48,
+  "seconds": 5.317063451002468,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Wind Farm Operations Update\",\n  \"bullets\": [\n    \"Rotor serviced 25 turbine blades\",\n    \"Nacelle replaced gear oil successfully\",\n    \"Tower published output logs\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Wind Farm Operations Update\",\n  \"bullets\": [\n    \"Rotor serviced 25 turbine blades\",\n    \"Nacelle replaced gear oil successfully\",\n    \"Tower published output logs\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Wind Farm Operations Update\",\n  \"bullets\": [\n    \"Rotor serviced 25 turbine blades\",\n    \"Nacelle replaced gear oil successfully\",\n    \"Tower published output logs\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rotor": true,
+          "required:Nacelle": true,
+          "required:Tower": true,
+          "required:25": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Rotor": true,
+          "position:2:Nacelle": true,
+          "position:3:Tower": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 229,
+      "completion_tokens": 48,
+      "seconds": 5.317063451002468,
+      "cache_hit": false,
+      "cache_key": "44e704d3974eb7b8d5e1a4a39cbfd51b7fc5af4019c28f59b4d8efffc468b71e",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_40",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Dome Reports 61 Clear Nights\",\n  \"bullets\": [\n    \"Dome logged 61 clear nights with stable conditions\",\n    \"Shutter repaired motor gears for smoother operation\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Dome": true,
+    "required:Shutter": true,
+    "required:61": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 186,
+  "total_completion_tokens": 50,
+  "seconds": 6.777100197999971,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Dome Reports 61 Clear Nights\",\n  \"bullets\": [\n    \"Dome logged 61 clear nights with stable conditions\",\n    \"Shutter repaired motor gears for smoother operation\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Dome Reports 61 Clear Nights\",\n  \"bullets\": [\n    \"Dome logged 61 clear nights with stable conditions\",\n    \"Shutter repaired motor gears for smoother operation\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Dome Reports 61 Clear Nights\",\n  \"bullets\": [\n    \"Dome logged 61 clear nights with stable conditions\",\n    \"Shutter repaired motor gears for smoother operation\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Dome": true,
+          "required:Shutter": true,
+          "required:61": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 186,
+      "completion_tokens": 50,
+      "seconds": 6.777100197999971,
+      "cache_hit": false,
+      "cache_key": "94942158937fc24e17ce0d9200b9bac277bf268664dbd75a2fbe773c76a52a72",
+      "finish_reason": "stop"
+    }
+  ]
+}

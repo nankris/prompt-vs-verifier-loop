@@ -1,0 +1,77 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_v2_35",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Stadium Updates Today\",\n  \"bullets\": [\n    \"Turf reseeded on 2 fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Turf": true,
+    "required:Bleacher": true,
+    "required:Scoreboard": true,
+    "required:2": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Turf": true,
+    "position:2:Bleacher": true,
+    "position:3:Scoreboard": true
+  },
+  "total_prompt_tokens": 378,
+  "total_completion_tokens": 50,
+  "seconds": 7.58946201100116,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Stadium Updates Today\",\n  \"bullets\": [\n    \"Turf reseeded on 2 fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Stadium Updates Today\",\n  \"bullets\": [\n    \"Turf reseeded on 2 fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Stadium Updates Today\",\n  \"bullets\": [\n    \"Turf reseeded on 2 fields\",\n    \"Bleacher repaired seat rows\",\n    \"Scoreboard tested display panels\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Turf": true,
+          "required:Bleacher": true,
+          "required:Scoreboard": true,
+          "required:2": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Turf": true,
+          "position:2:Bleacher": true,
+          "position:3:Scoreboard": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 378,
+      "completion_tokens": 50,
+      "seconds": 7.58946201100116,
+      "cache_hit": false,
+      "cache_key": "64db4bdde9d8c11bad0a6d9b3c14d9ebf3b17e07c4b4bf3f70a85e7f1791597d",
+      "finish_reason": "stop"
+    }
+  ]
+}

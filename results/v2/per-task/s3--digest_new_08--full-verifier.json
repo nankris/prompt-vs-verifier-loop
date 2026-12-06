@@ -1,0 +1,167 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_new_08",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9375,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Mosaic": true,
+    "required:Fresco": true,
+    "required:Gallery": true,
+    "required:11": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Mosaic": true,
+    "position:2:Fresco": true,
+    "position:3:Gallery": true
+  },
+  "total_prompt_tokens": 951,
+  "total_completion_tokens": 156,
+  "seconds": 22.034227440995892,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9375,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Mosaic": true,
+          "required:Fresco": true,
+          "required:Gallery": true,
+          "required:11": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Mosaic": true,
+          "position:2:Fresco": true,
+          "position:3:Gallery": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 30 characters."
+        ]
+      },
+      "prompt_tokens": 227,
+      "completion_tokens": 52,
+      "seconds": 7.693378197000129,
+      "cache_hit": false,
+      "cache_key": "501de335a298a7f777d8544b426d20a1999814b6ef1959fb915912f9f970c9dd",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9375,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Mosaic": true,
+          "required:Fresco": true,
+          "required:Gallery": true,
+          "required:11": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Mosaic": true,
+          "position:2:Fresco": true,
+          "position:3:Gallery": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 30 characters."
+        ]
+      },
+      "prompt_tokens": 317,
+      "completion_tokens": 52,
+      "seconds": 7.100840733997757,
+      "cache_hit": false,
+      "cache_key": "0e7fa1b72b82f8242d76d2ec45283d64a52bfab986818065504738bd22c1d6d6",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Mosaic, Fresco, Gallery Updates\",\n  \"bullets\": [\n    \"Mosaic restored 11 ceramic bowls\",\n    \"Fresco cataloged bronze tools\",\n    \"Gallery installed humidity monitors\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9375,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Mosaic": true,
+          "required:Fresco": true,
+          "required:Gallery": true,
+          "required:11": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Mosaic": true,
+          "position:2:Fresco": true,
+          "position:3:Gallery": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 30 characters."
+        ]
+      },
+      "prompt_tokens": 407,
+      "completion_tokens": 52,
+      "seconds": 7.240008509998006,
+      "cache_hit": false,
+      "cache_key": "621c4d990b9296faea16230c60d64c336a66289c03aac61b56603d759ed6f295",
+      "finish_reason": "stop"
+    }
+  ]
+}

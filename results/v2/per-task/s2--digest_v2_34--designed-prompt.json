@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_34",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Fish Stocking and Counts Update\",\n  \"bullets\": [\n    \"Trout stocked in 4 mountain lakes for spawning\",\n    \"Salmon counted during ladder passes in 4 sites\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Trout": true,
+    "required:Salmon": true,
+    "required:4": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 296,
+  "total_completion_tokens": 49,
+  "seconds": 7.094561896999949,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Fish Stocking and Counts Update\",\n  \"bullets\": [\n    \"Trout stocked in 4 mountain lakes for spawning\",\n    \"Salmon counted during ladder passes in 4 sites\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Fish Stocking and Counts Update\",\n  \"bullets\": [\n    \"Trout stocked in 4 mountain lakes for spawning\",\n    \"Salmon counted during ladder passes in 4 sites\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Fish Stocking and Counts Update\",\n  \"bullets\": [\n    \"Trout stocked in 4 mountain lakes for spawning\",\n    \"Salmon counted during ladder passes in 4 sites\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Trout": true,
+          "required:Salmon": true,
+          "required:4": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 296,
+      "completion_tokens": 49,
+      "seconds": 7.094561896999949,
+      "cache_hit": false,
+      "cache_key": "5b7ee232ab89d665c90dd89d900bfc01d09466be6dfe6eaea6bb4b0d8f172db2",
+      "finish_reason": "stop"
+    }
+  ]
+}

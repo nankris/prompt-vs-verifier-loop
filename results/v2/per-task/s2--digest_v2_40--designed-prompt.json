@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_40",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Dome Records 61 Clear Nights\",\n  \"bullets\": [\n    \"Dome logged 61 clear nights and Shutter repaired motor gears\",\n    \"Optics cleaned after Dome and Shutter maintenance\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Dome": true,
+    "required:Shutter": true,
+    "required:61": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 301,
+  "total_completion_tokens": 54,
+  "seconds": 7.732193021001876,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Dome Records 61 Clear Nights\",\n  \"bullets\": [\n    \"Dome logged 61 clear nights and Shutter repaired motor gears\",\n    \"Optics cleaned after Dome and Shutter maintenance\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Dome Records 61 Clear Nights\",\n  \"bullets\": [\n    \"Dome logged 61 clear nights and Shutter repaired motor gears\",\n    \"Optics cleaned after Dome and Shutter maintenance\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Dome Records 61 Clear Nights\",\n  \"bullets\": [\n    \"Dome logged 61 clear nights and Shutter repaired motor gears\",\n    \"Optics cleaned after Dome and Shutter maintenance\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Dome": true,
+          "required:Shutter": true,
+          "required:61": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 301,
+      "completion_tokens": 54,
+      "seconds": 7.732193021001876,
+      "cache_hit": false,
+      "cache_key": "a498e96e4db5bb5fb235a082fa1fbc83b10f7f8d46d4b855a19987df0d96c607",
+      "finish_reason": "stop"
+    }
+  ]
+}

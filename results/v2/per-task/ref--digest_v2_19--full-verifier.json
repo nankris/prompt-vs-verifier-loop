@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_19",
+  "arm": "full-verifier",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Textile Testing and Maintenance\",\n  \"bullets\": [\n    \"Loom wove 26 test fabrics and inspected weft color fastness\",\n    \"Spindle dyed wool samples and repaired thread guides\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Loom": true,
+    "required:Spindle": true,
+    "required:26": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 190,
+  "total_completion_tokens": 54,
+  "seconds": 9.442591764000099,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Textile Testing and Maintenance\",\n  \"bullets\": [\n    \"Loom wove 26 test fabrics and inspected weft color fastness\",\n    \"Spindle dyed wool samples and repaired thread guides\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Textile Testing and Maintenance\",\n  \"bullets\": [\n    \"Loom wove 26 test fabrics and inspected weft color fastness\",\n    \"Spindle dyed wool samples and repaired thread guides\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Textile Testing and Maintenance\",\n  \"bullets\": [\n    \"Loom wove 26 test fabrics and inspected weft color fastness\",\n    \"Spindle dyed wool samples and repaired thread guides\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Loom": true,
+          "required:Spindle": true,
+          "required:26": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 190,
+      "completion_tokens": 54,
+      "seconds": 9.442591764000099,
+      "cache_hit": true,
+      "cache_key": "56b92fc71f1b3c027212cf44551d3d2ed60fefa4efbfef10ae3afb911b70733a",
+      "finish_reason": "stop"
+    }
+  ]
+}

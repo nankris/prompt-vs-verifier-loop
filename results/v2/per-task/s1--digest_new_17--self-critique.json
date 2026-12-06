@@ -1,0 +1,123 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_new_17",
+  "arm": "self-critique",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Food Science Updates\",\n  \"bullets\": [\n    \"Grain tested 19 storage methods\",\n    \"Yeast measured fermentation temperatures\",\n    \"Brine published preservation results\",\n    \"Starch calibrated moisture meters\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Grain": true,
+    "required:Yeast": true,
+    "required:Brine": true,
+    "required:Starch": true,
+    "required:19": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Grain": true,
+    "position:2:Yeast": true,
+    "position:3:Brine": true,
+    "position:4:Starch": true
+  },
+  "total_prompt_tokens": 571,
+  "total_completion_tokens": 57,
+  "seconds": 7.9855626429998665,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Food Science Updates\",\n  \"bullets\": [\n    \"Grain tested 19 storage methods\",\n    \"Yeast measured fermentation temperatures\",\n    \"Brine published preservation results\",\n    \"Starch calibrated moisture meters\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Food Science Updates\",\n  \"bullets\": [\n    \"Grain tested 19 storage methods\",\n    \"Yeast measured fermentation temperatures\",\n    \"Brine published preservation results\",\n    \"Starch calibrated moisture meters\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Food Science Updates\",\n  \"bullets\": [\n    \"Grain tested 19 storage methods\",\n    \"Yeast measured fermentation temperatures\",\n    \"Brine published preservation results\",\n    \"Starch calibrated moisture meters\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Grain": true,
+          "required:Yeast": true,
+          "required:Brine": true,
+          "required:Starch": true,
+          "required:19": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Grain": true,
+          "position:2:Yeast": true,
+          "position:3:Brine": true,
+          "position:4:Starch": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": false
+      },
+      "prompt_tokens": 239,
+      "completion_tokens": 55,
+      "seconds": 6.636510244999954,
+      "cache_hit": false,
+      "cache_key": "0f2e16dd1b7136e94f0f227a5528ed532fc0680993be928cb7334f2879b6980f",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "OK",
+      "raw_output": "OK",
+      "effective_answer": "{\n  \"title\": \"Food Science Updates\",\n  \"bullets\": [\n    \"Grain tested 19 storage methods\",\n    \"Yeast measured fermentation temperatures\",\n    \"Brine published preservation results\",\n    \"Starch calibrated moisture meters\"\n  ]\n}",
+      "accepted_ok": true,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Grain": true,
+          "required:Yeast": true,
+          "required:Brine": true,
+          "required:Starch": true,
+          "required:19": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Grain": true,
+          "position:2:Yeast": true,
+          "position:3:Brine": true,
+          "position:4:Starch": true
+        }
+      },
+      "checker": {
+        "kind": "self",
+        "ok": true
+      },
+      "prompt_tokens": 332,
+      "completion_tokens": 2,
+      "seconds": 1.3490523979999125,
+      "cache_hit": false,
+      "cache_key": "a850c58335423bbbcebb08ca17c8c949d91b4c7b3c55f82dbf292a1c57b49ad6",
+      "finish_reason": "stop"
+    }
+  ]
+}

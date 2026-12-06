@@ -1,0 +1,133 @@
+{
+  "model": "strong",
+  "run": "s3",
+  "task": "digest_15",
+  "arm": "full-verifier",
+  "attempts": 2,
+  "final_answer": "{\n  \"title\": \"Brief: Speech Systems Update\",\n  \"bullets\": [\n    \"Sorrel tested recognition with 45 speakers\",\n    \"Tamarind released accent stats\",\n    \"Upland cut latency to 80 ms\",\n    \"Verbena added transcription export\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Sorrel": true,
+    "required:45": true,
+    "required:Tamarind": true,
+    "required:Upland": true,
+    "required:80": true,
+    "required:Verbena": true,
+    "forbidden:Wattle": true,
+    "forbidden:Xenia": true,
+    "position:1:Sorrel": true,
+    "position:2:Tamarind": true,
+    "position:3:Upland": true,
+    "position:4:Verbena": true,
+    "title_prefix": true
+  },
+  "total_prompt_tokens": 681,
+  "total_completion_tokens": 134,
+  "seconds": 19.480569147002825,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Brief: Speech Systems Update\",\n  \"bullets\": [\n    \"Sorrel tested speech recognition with 45 speakers\",\n    \"Tamarind released accent coverage statistics\",\n    \"Upland cut median latency to 80 milliseconds\",\n    \"Verbena added local transcription export\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Speech Systems Update\",\n  \"bullets\": [\n    \"Sorrel tested speech recognition with 45 speakers\",\n    \"Tamarind released accent coverage statistics\",\n    \"Upland cut median latency to 80 milliseconds\",\n    \"Verbena added local transcription export\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Speech Systems Update\",\n  \"bullets\": [\n    \"Sorrel tested speech recognition with 45 speakers\",\n    \"Tamarind released accent coverage statistics\",\n    \"Upland cut median latency to 80 milliseconds\",\n    \"Verbena added local transcription export\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.95,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Sorrel": true,
+          "required:45": true,
+          "required:Tamarind": true,
+          "required:Upland": true,
+          "required:80": true,
+          "required:Verbena": true,
+          "forbidden:Wattle": true,
+          "forbidden:Xenia": true,
+          "position:1:Sorrel": true,
+          "position:2:Tamarind": true,
+          "position:3:Upland": true,
+          "position:4:Verbena": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "word_limit: Each bullet must have at most 6 whitespace-separated words."
+        ]
+      },
+      "prompt_tokens": 286,
+      "completion_tokens": 69,
+      "seconds": 9.290614035002363,
+      "cache_hit": false,
+      "cache_key": "af8852d4c091252b501673102db579c9133c7cbccf3a23e2c64e989ff33cd25a",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Brief: Speech Systems Update\",\n  \"bullets\": [\n    \"Sorrel tested recognition with 45 speakers\",\n    \"Tamarind released accent stats\",\n    \"Upland cut latency to 80 ms\",\n    \"Verbena added transcription export\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Speech Systems Update\",\n  \"bullets\": [\n    \"Sorrel tested recognition with 45 speakers\",\n    \"Tamarind released accent stats\",\n    \"Upland cut latency to 80 ms\",\n    \"Verbena added transcription export\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Speech Systems Update\",\n  \"bullets\": [\n    \"Sorrel tested recognition with 45 speakers\",\n    \"Tamarind released accent stats\",\n    \"Upland cut latency to 80 ms\",\n    \"Verbena added transcription export\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Sorrel": true,
+          "required:45": true,
+          "required:Tamarind": true,
+          "required:Upland": true,
+          "required:80": true,
+          "required:Verbena": true,
+          "forbidden:Wattle": true,
+          "forbidden:Xenia": true,
+          "position:1:Sorrel": true,
+          "position:2:Tamarind": true,
+          "position:3:Upland": true,
+          "position:4:Verbena": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 395,
+      "completion_tokens": 65,
+      "seconds": 10.189955112000462,
+      "cache_hit": false,
+      "cache_key": "e5aa2483600a2ecbc29d2326188a5754268b0802c0e313f3861be77e3d2773c6",
+      "finish_reason": "stop"
+    }
+  ]
+}

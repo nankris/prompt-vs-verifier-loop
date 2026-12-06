@@ -1,0 +1,151 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_01",
+  "arm": "partial-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18% Birch's 3 centers aid research\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9166666666666666,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": false,
+    "required:Aster": true,
+    "required:12": true,
+    "required:Birch": true,
+    "required:3": true,
+    "forbidden:Dune": true
+  },
+  "total_prompt_tokens": 986,
+  "total_completion_tokens": 193,
+  "seconds": 28.75809021600071,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages; Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18%; Birch's 3 centers aid research\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages; Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18%; Birch's 3 centers aid research\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages; Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18%; Birch's 3 centers aid research\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9166666666666666,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Aster": true,
+          "required:12": true,
+          "required:Birch": true,
+          "required:3": true,
+          "forbidden:Dune": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "word_limit: Each bullet must have at most 12 whitespace-separated words."
+        ]
+      },
+      "prompt_tokens": 223,
+      "completion_tokens": 65,
+      "seconds": 8.995322910999676,
+      "cache_hit": false,
+      "cache_key": "139103352443d6f5a809a238aaba391f5d402463b311fca912faf34e3f8a8481",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18% Birch's 3 centers aid research\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18% Birch's 3 centers aid research\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18% Birch's 3 centers aid research\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9166666666666666,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Aster": true,
+          "required:12": true,
+          "required:Birch": true,
+          "required:3": true,
+          "forbidden:Dune": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "word_limit: Each bullet must have at most 12 whitespace-separated words."
+        ]
+      },
+      "prompt_tokens": 329,
+      "completion_tokens": 64,
+      "seconds": 9.25099630099794,
+      "cache_hit": false,
+      "cache_key": "1136a1922b0c4f454107d7254f3514ef76c6e85e70f68401a80bb720cc3b4c2d",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18% Birch's 3 centers aid research\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18% Birch's 3 centers aid research\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"AI & Data Center Updates\",\n  \"bullets\": [\n    \"Aster launched a model with 12 supported languages Birch opened 3 regional data centers\",\n    \"Cobalt reduced inference latency by 18% Birch's 3 centers aid research\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9166666666666666,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": false,
+          "required:Aster": true,
+          "required:12": true,
+          "required:Birch": true,
+          "required:3": true,
+          "forbidden:Dune": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "word_limit: Each bullet must have at most 12 whitespace-separated words."
+        ]
+      },
+      "prompt_tokens": 434,
+      "completion_tokens": 64,
+      "seconds": 10.511771004003094,
+      "cache_hit": false,
+      "cache_key": "e6a2c5f6b34d8360ab3d790e0f223db77e12bb87e7fa40c87914e3eb26e48c07",
+      "finish_reason": "stop"
+    }
+  ]
+}

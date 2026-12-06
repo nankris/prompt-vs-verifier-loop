@@ -1,0 +1,147 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_13",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Measures Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves, Crust measured oven humidity\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": false,
+  "content_pass": true,
+  "score": 0.9090909090909091,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": false,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Rye": true,
+    "required:Crust": true,
+    "required:75": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 870,
+  "total_completion_tokens": 189,
+  "seconds": 26.061526405999757,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Monitors Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with precise Crust measurements\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Monitors Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with precise Crust measurements\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Monitors Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with precise Crust measurements\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rye": true,
+          "required:Crust": true,
+          "required:75": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 189,
+      "completion_tokens": 63,
+      "seconds": 8.610235282001668,
+      "cache_hit": false,
+      "cache_key": "6bde15ef15ae02a0347899dae25721b686a5a23dbb5fcea5ad3beb4c43ec25f7",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Monitors Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with precise Crust measurements\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Monitors Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with precise Crust measurements\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Monitors Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves with precise Crust measurements\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rye": true,
+          "required:Crust": true,
+          "required:75": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 290,
+      "completion_tokens": 63,
+      "seconds": 8.42708450599821,
+      "cache_hit": false,
+      "cache_key": "03a3822cb0f2271e8715422a6f2dcb44ba91ad1b0a46fae5f86c3de12f6ece90",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Measures Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves, Crust measured oven humidity\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Measures Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves, Crust measured oven humidity\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Rye Bakes 75 Loaves, Crust Measures Humidity\",\n  \"bullets\": [\n    \"Rye baked 75 test loaves, Crust measured oven humidity\",\n    \"Crumb shared starter notes after gluten flour blend testing\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9090909090909091,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Rye": true,
+          "required:Crust": true,
+          "required:75": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 40 characters."
+        ]
+      },
+      "prompt_tokens": 391,
+      "completion_tokens": 63,
+      "seconds": 9.02420661799988,
+      "cache_hit": false,
+      "cache_key": "ffe3f96a12c19c2a12a9b23ee77d55011d7a5018ca12ba29a51d17ec168f20f0",
+      "finish_reason": "stop"
+    }
+  ]
+}

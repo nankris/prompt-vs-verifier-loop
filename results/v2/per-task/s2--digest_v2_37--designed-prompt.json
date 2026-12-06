@@ -1,0 +1,67 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_v2_37",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Tunnel Progress Update\",\n  \"bullets\": [\n    \"Bore drilled 140 meters today, advancing project timeline.\",\n    \"Liner sealed wall joints to ensure structural integrity.\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Bore": true,
+    "required:Liner": true,
+    "required:140": true,
+    "forbidden:Glitter": true
+  },
+  "total_prompt_tokens": 303,
+  "total_completion_tokens": 49,
+  "seconds": 7.186585210998601,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Tunnel Progress Update\",\n  \"bullets\": [\n    \"Bore drilled 140 meters today, advancing project timeline.\",\n    \"Liner sealed wall joints to ensure structural integrity.\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Tunnel Progress Update\",\n  \"bullets\": [\n    \"Bore drilled 140 meters today, advancing project timeline.\",\n    \"Liner sealed wall joints to ensure structural integrity.\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Tunnel Progress Update\",\n  \"bullets\": [\n    \"Bore drilled 140 meters today, advancing project timeline.\",\n    \"Liner sealed wall joints to ensure structural integrity.\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Bore": true,
+          "required:Liner": true,
+          "required:140": true,
+          "forbidden:Glitter": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 303,
+      "completion_tokens": 49,
+      "seconds": 7.186585210998601,
+      "cache_hit": false,
+      "cache_key": "8fd2fc2aea3537779ead04c487fe1eb9caa8d34cc80386308d471a34ffcb1e3a",
+      "finish_reason": "stop"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "model": "strong",
+  "run": "s2",
+  "task": "digest_04",
+  "arm": "partial-verifier",
+  "attempts": 3,
+  "final_answer": "{\"title\": \"Nori, Opal, Pine: Daily Updates\", \"bullets\": [\"Nori published 240 labeled satellite images\", \"Opal corrected weather timestamps\", \"Pine launched a dataset search portal\"]}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Nori": true,
+    "required:240": true,
+    "required:Opal": true,
+    "required:Pine": true,
+    "forbidden:Quartz": true
+  },
+  "total_prompt_tokens": 912,
+  "total_completion_tokens": 164,
+  "seconds": 24.34653497499312,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Satellite, Weather, and Search Updates\",\n  \"bullets\": [\n    \"Nori released 240 labeled satellite images\",\n    \"Opal fixed timestamps in weather archive\",\n    \"Pine launched a dataset search portal\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Satellite, Weather, and Search Updates\",\n  \"bullets\": [\n    \"Nori released 240 labeled satellite images\",\n    \"Opal fixed timestamps in weather archive\",\n    \"Pine launched a dataset search portal\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Satellite, Weather, and Search Updates\",\n  \"bullets\": [\n    \"Nori released 240 labeled satellite images\",\n    \"Opal fixed timestamps in weather archive\",\n    \"Pine launched a dataset search portal\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9166666666666666,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Nori": true,
+          "required:240": true,
+          "required:Opal": true,
+          "required:Pine": true,
+          "forbidden:Quartz": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 36 characters."
+        ]
+      },
+      "prompt_tokens": 208,
+      "completion_tokens": 58,
+      "seconds": 7.261815944999398,
+      "cache_hit": false,
+      "cache_key": "122df26af3a0f2ac1a69571b13370d8e9ae8177fae516ae2d08ea08c7de77289",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Satellite, Weather, and Search Updates\",\n  \"bullets\": [\n    \"Nori released 240 labeled satellite images\",\n    \"Opal fixed timestamps in weather archive\",\n    \"Pine launched a dataset search portal\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Satellite, Weather, and Search Updates\",\n  \"bullets\": [\n    \"Nori released 240 labeled satellite images\",\n    \"Opal fixed timestamps in weather archive\",\n    \"Pine launched a dataset search portal\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Satellite, Weather, and Search Updates\",\n  \"bullets\": [\n    \"Nori released 240 labeled satellite images\",\n    \"Opal fixed timestamps in weather archive\",\n    \"Pine launched a dataset search portal\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": false,
+        "content_pass": true,
+        "score": 0.9166666666666666,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": false,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Nori": true,
+          "required:240": true,
+          "required:Opal": true,
+          "required:Pine": true,
+          "forbidden:Quartz": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": false,
+        "violations": [
+          "title_length: title must have at most 36 characters."
+        ]
+      },
+      "prompt_tokens": 304,
+      "completion_tokens": 58,
+      "seconds": 9.147876371996972,
+      "cache_hit": false,
+      "cache_key": "80f545d2d1323aec86f21c2d7059433c37fb9630ca16020b052535e8028bb8ac",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\"title\": \"Nori, Opal, Pine: Daily Updates\", \"bullets\": [\"Nori published 240 labeled satellite images\", \"Opal corrected weather timestamps\", \"Pine launched a dataset search portal\"]}",
+      "raw_output": "{\"title\": \"Nori, Opal, Pine: Daily Updates\", \"bullets\": [\"Nori published 240 labeled satellite images\", \"Opal corrected weather timestamps\", \"Pine launched a dataset search portal\"]}",
+      "effective_answer": "{\"title\": \"Nori, Opal, Pine: Daily Updates\", \"bullets\": [\"Nori published 240 labeled satellite images\", \"Opal corrected weather timestamps\", \"Pine launched a dataset search portal\"]}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Nori": true,
+          "required:240": true,
+          "required:Opal": true,
+          "required:Pine": true,
+          "forbidden:Quartz": true
+        }
+      },
+      "checker": {
+        "kind": "visible",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 400,
+      "completion_tokens": 48,
+      "seconds": 7.936842657996749,
+      "cache_hit": false,
+      "cache_key": "83417bf0238d5118a3105acd32c827585a41339f63f6ec93ec68a4d0df2cab7f",
+      "finish_reason": "stop"
+    }
+  ]
+}

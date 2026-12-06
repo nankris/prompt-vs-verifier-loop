@@ -1,0 +1,81 @@
+{
+  "model": "strong",
+  "run": "ref",
+  "task": "digest_v2_27",
+  "arm": "designed-prompt",
+  "attempts": 1,
+  "final_answer": "{\n  \"title\": \"Shipping Updates Today\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+  "full_pass": true,
+  "visible_pass": true,
+  "content_pass": true,
+  "score": 1.0,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Cargo": true,
+    "required:Ballast": true,
+    "required:Hull": true,
+    "required:Keel": true,
+    "required:37": true,
+    "forbidden:Glitter": true,
+    "forbidden:Hype": true,
+    "position:1:Cargo": true,
+    "position:2:Ballast": true,
+    "position:3:Hull": true,
+    "position:4:Keel": true
+  },
+  "total_prompt_tokens": 392,
+  "total_completion_tokens": 54,
+  "seconds": 10.360928687001433,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Shipping Updates Today\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Shipping Updates Today\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Shipping Updates Today\",\n  \"bullets\": [\n    \"Cargo loaded 37 container units\",\n    \"Ballast balanced hull tanks\",\n    \"Hull painted rust patches\",\n    \"Keel published route plans\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": true,
+        "visible_pass": true,
+        "content_pass": true,
+        "score": 1.0,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Cargo": true,
+          "required:Ballast": true,
+          "required:Hull": true,
+          "required:Keel": true,
+          "required:37": true,
+          "forbidden:Glitter": true,
+          "forbidden:Hype": true,
+          "position:1:Cargo": true,
+          "position:2:Ballast": true,
+          "position:3:Hull": true,
+          "position:4:Keel": true
+        }
+      },
+      "checker": {
+        "kind": "none",
+        "pass": true,
+        "violations": []
+      },
+      "prompt_tokens": 392,
+      "completion_tokens": 54,
+      "seconds": 10.360928687001433,
+      "cache_hit": false,
+      "cache_key": "ee74ca1a06912984950376d29744076b13345ebdd10d3c00fa153d1041b6d6f7",
+      "finish_reason": "stop"
+    }
+  ]
+}

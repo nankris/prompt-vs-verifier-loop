@@ -1,0 +1,186 @@
+{
+  "model": "strong",
+  "run": "s1",
+  "task": "digest_14",
+  "arm": "full-verifier",
+  "attempts": 3,
+  "final_answer": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+  "full_pass": false,
+  "visible_pass": true,
+  "content_pass": false,
+  "score": 0.9,
+  "checks": {
+    "valid_json": true,
+    "exact_keys": true,
+    "title_string": true,
+    "title_length": true,
+    "bullet_strings": true,
+    "bullet_count": true,
+    "word_limit": true,
+    "required:Lagoon": true,
+    "required:2": false,
+    "required:Marsh": true,
+    "required:90": false,
+    "required:Nectar": true,
+    "required:Osprey": true,
+    "forbidden:Pebble": true,
+    "forbidden:Raven": true,
+    "position:1:Lagoon": true,
+    "position:2:Marsh": true,
+    "position:3:Nectar": true,
+    "position:4:Osprey": true,
+    "title_prefix": true
+  },
+  "total_prompt_tokens": 1242,
+  "total_completion_tokens": 192,
+  "seconds": 27.496606839999004,
+  "history": [
+    {
+      "attempt": 1,
+      "output": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": true,
+        "content_pass": false,
+        "score": 0.9,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Lagoon": true,
+          "required:2": false,
+          "required:Marsh": true,
+          "required:90": false,
+          "required:Nectar": true,
+          "required:Osprey": true,
+          "forbidden:Pebble": true,
+          "forbidden:Raven": true,
+          "position:1:Lagoon": true,
+          "position:2:Marsh": true,
+          "position:3:Nectar": true,
+          "position:4:Osprey": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "required:2: Bullets must contain whole term '2' (case-insensitive).",
+          "required:90: Bullets must contain whole term '90' (case-insensitive)."
+        ]
+      },
+      "prompt_tokens": 287,
+      "completion_tokens": 64,
+      "seconds": 10.933101288999751,
+      "cache_hit": false,
+      "cache_key": "e6d202eedb7e17bff581edd38c79edcbfa6254a499361c31f7c55cac17ac9994",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 2,
+      "output": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": true,
+        "content_pass": false,
+        "score": 0.9,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Lagoon": true,
+          "required:2": false,
+          "required:Marsh": true,
+          "required:90": false,
+          "required:Nectar": true,
+          "required:Osprey": true,
+          "forbidden:Pebble": true,
+          "forbidden:Raven": true,
+          "position:1:Lagoon": true,
+          "position:2:Marsh": true,
+          "position:3:Nectar": true,
+          "position:4:Osprey": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "required:2: Bullets must contain whole term '2' (case-insensitive).",
+          "required:90: Bullets must contain whole term '90' (case-insensitive)."
+        ]
+      },
+      "prompt_tokens": 414,
+      "completion_tokens": 64,
+      "seconds": 7.538751574000344,
+      "cache_hit": false,
+      "cache_key": "726b86d579eec2a9c4b8575c7d155aa2f9ba18747b615fe80fafc43759ebe3cd",
+      "finish_reason": "stop"
+    },
+    {
+      "attempt": 3,
+      "output": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "raw_output": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "effective_answer": "{\n  \"title\": \"Brief: Edge Updates Today\",\n  \"bullets\": [\n    \"Lagoon runs offline assistant on 2GB\",\n    \"Marsh reduced package to 90MB\",\n    \"Nectar added local audit logs\",\n    \"Osprey released rollback tooling\"\n  ]\n}",
+      "accepted_ok": false,
+      "grade": {
+        "full_pass": false,
+        "visible_pass": true,
+        "content_pass": false,
+        "score": 0.9,
+        "checks": {
+          "valid_json": true,
+          "exact_keys": true,
+          "title_string": true,
+          "title_length": true,
+          "bullet_strings": true,
+          "bullet_count": true,
+          "word_limit": true,
+          "required:Lagoon": true,
+          "required:2": false,
+          "required:Marsh": true,
+          "required:90": false,
+          "required:Nectar": true,
+          "required:Osprey": true,
+          "forbidden:Pebble": true,
+          "forbidden:Raven": true,
+          "position:1:Lagoon": true,
+          "position:2:Marsh": true,
+          "position:3:Nectar": true,
+          "position:4:Osprey": true,
+          "title_prefix": true
+        }
+      },
+      "checker": {
+        "kind": "full",
+        "pass": false,
+        "violations": [
+          "required:2: Bullets must contain whole term '2' (case-insensitive).",
+          "required:90: Bullets must contain whole term '90' (case-insensitive)."
+        ]
+      },
+      "prompt_tokens": 541,
+      "completion_tokens": 64,
+      "seconds": 9.024753976998909,
+      "cache_hit": false,
+      "cache_key": "6ab8dad06ff62e33930e9b6769cc7cf1f9897656f4fb9dac6001b22078113b44",
+      "finish_reason": "stop"
+    }
+  ]
+}
